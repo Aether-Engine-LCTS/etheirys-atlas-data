@@ -1,0 +1,303 @@
+{
+  "$schema_note": "Dimension registry for the Etheirys atlas. IDs use the etheirys: namespace; world_source_dimension maps to etheirys-world-source layer0/world.json dimensions[].id, and minecraft_dimension matches its Minecraft compiler naming.",
+  "scale": {
+    "blocks_per_meter": 1,
+    "horizontal_axes": {
+      "x": "east",
+      "z": "south"
+    },
+    "vertical_axis": "y (up), blocks",
+    "sea_level": 63,
+    "note": "Same 1:1 convention as etheirys-world-source layer0/world.json."
+  },
+  "minecraft_world_border": {
+    "min": -29999984,
+    "max": 29999984,
+    "note": "Minecraft Java world border limit; atlas coordinates must stay inside."
+  },
+  "eras": [
+    {
+      "id": "era-00-amaurot",
+      "index": 0,
+      "name": "Era 0: Amaurot (Pre-Sundering)",
+      "world_source": true,
+      "note": "Mirrors etheirys-world-source eras/era-00-amaurot.json."
+    },
+    {
+      "id": "era-01-pre-calamity",
+      "index": 1,
+      "name": "Era 1: Pre-Calamity (1.0)",
+      "world_source": true
+    },
+    {
+      "id": "era-02-post-calamity",
+      "index": 2,
+      "name": "Era 2: Post-Calamity (ARR, Seventh Umbral Era)",
+      "world_source": true
+    },
+    {
+      "id": "era-03-heavensward",
+      "index": 3,
+      "name": "Era 3: Heavensward",
+      "world_source": false,
+      "status": "extensible_proposed",
+      "note": "Proposed additive modern Era; append to etheirys-world-source eras/ when adopted."
+    },
+    {
+      "id": "era-04-stormblood",
+      "index": 4,
+      "name": "Era 4: Stormblood",
+      "world_source": false,
+      "status": "extensible_proposed"
+    },
+    {
+      "id": "era-05-shadowbringers",
+      "index": 5,
+      "name": "Era 5: Shadowbringers",
+      "world_source": false,
+      "status": "extensible_proposed"
+    },
+    {
+      "id": "era-06-endwalker",
+      "index": 6,
+      "name": "Era 6: Endwalker",
+      "world_source": false,
+      "status": "extensible_proposed"
+    },
+    {
+      "id": "era-07-dawntrail",
+      "index": 7,
+      "name": "Era 7: Dawntrail",
+      "world_source": false,
+      "status": "extensible_proposed"
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "etheirys:source",
+      "name": "The Source (Etheirys)",
+      "kind": "anchor_world",
+      "world_source_dimension": "source",
+      "minecraft_dimension": "minecraft:overworld",
+      "scope": "Full continuous planet surface: Aldenard/Eorzea, Vylbrand, Abalathia's Spine and sky islands, seas, Ilsabard, Othard, Hingashi, Tural; plus high-altitude and space bands.",
+      "continuous": true,
+      "invisible_walls": false,
+      "eras": [
+        "era-00-amaurot",
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "open_from_era": "era-00-amaurot"
+    },
+    {
+      "id": "etheirys:first",
+      "name": "The First (Norvrandt, The Empty, Flood-of-Light expanse)",
+      "kind": "shard",
+      "shard": 1,
+      "world_source_dimension": "shard_01",
+      "minecraft_dimension": "etheirys:shard_01",
+      "scope": "Norvrandt and The Empty after the Flood of Light.",
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-01-pre-calamity"
+    },
+    {
+      "id": "etheirys:thirteenth",
+      "name": "The Thirteenth (The Void)",
+      "kind": "shard",
+      "shard": 13,
+      "world_source_dimension": "shard_13",
+      "minecraft_dimension": "etheirys:shard_13",
+      "scope": "Troia, Zero's Domain / Baron, Red Moon / Contramemoria, World of Darkness.",
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-01-pre-calamity"
+    },
+    {
+      "id": "etheirys:shard_02",
+      "name": "Second Shard",
+      "kind": "shard",
+      "shard": 2,
+      "world_source_dimension": "shard_02",
+      "minecraft_dimension": "etheirys:shard_02",
+      "slot": "reflection_slot",
+      "status": "reserved",
+      "scope": "Extensible reflection slot; regions can be added additively.",
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-01-pre-calamity"
+    },
+    {
+      "id": "etheirys:shard_03",
+      "name": "Third Shard",
+      "kind": "shard",
+      "shard": 3,
+      "world_source_dimension": "shard_03",
+      "minecraft_dimension": "etheirys:shard_03",
+      "slot": "reflection_slot",
+      "status": "reserved",
+      "scope": "Extensible reflection slot; regions can be added additively.",
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-01-pre-calamity"
+    },
+    {
+      "id": "etheirys:shard_04",
+      "name": "Fourth Shard",
+      "kind": "shard",
+      "shard": 4,
+      "world_source_dimension": "shard_04",
+      "minecraft_dimension": "etheirys:shard_04",
+      "slot": "reflection_slot",
+      "status": "reserved",
+      "scope": "Extensible reflection slot; regions can be added additively.",
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-01-pre-calamity"
+    },
+    {
+      "id": "etheirys:shard_05",
+      "name": "Fifth Shard",
+      "kind": "shard",
+      "shard": 5,
+      "world_source_dimension": "shard_05",
+      "minecraft_dimension": "etheirys:shard_05",
+      "slot": "reflection_slot",
+      "status": "reserved",
+      "scope": "Extensible reflection slot; regions can be added additively.",
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-01-pre-calamity"
+    },
+    {
+      "id": "etheirys:shard_06",
+      "name": "Sixth Shard",
+      "kind": "shard",
+      "shard": 6,
+      "world_source_dimension": "shard_06",
+      "minecraft_dimension": "etheirys:shard_06",
+      "slot": "reflection_slot",
+      "status": "reserved",
+      "scope": "Extensible reflection slot; regions can be added additively.",
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-01-pre-calamity"
+    },
+    {
+      "id": "etheirys:shard_07",
+      "name": "Seventh Shard",
+      "kind": "shard",
+      "shard": 7,
+      "world_source_dimension": "shard_07",
+      "minecraft_dimension": "etheirys:shard_07",
+      "slot": "reflection_slot",
+      "status": "reserved",
+      "scope": "Extensible reflection slot; regions can be added additively.",
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-01-pre-calamity"
+    },
+    {
+      "id": "etheirys:shard_08",
+      "name": "Eighth Shard",
+      "kind": "shard",
+      "shard": 8,
+      "world_source_dimension": "shard_08",
+      "minecraft_dimension": "etheirys:shard_08",
+      "slot": "reflection_slot",
+      "status": "reserved",
+      "scope": "Extensible reflection slot; regions can be added additively.",
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-01-pre-calamity"
+    },
+    {
+      "id": "etheirys:shard_09",
+      "name": "Ninth Shard (Alexandria reflection tie-in)",
+      "kind": "shard",
+      "shard": 9,
+      "world_source_dimension": "shard_09",
+      "minecraft_dimension": "etheirys:shard_09",
+      "slot": "reflection_slot",
+      "status": "tie_in_anchor",
+      "scope": "Extensible reflection slot; regions can be added additively.",
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-01-pre-calamity"
+    },
+    {
+      "id": "etheirys:shard_10",
+      "name": "Tenth Shard",
+      "kind": "shard",
+      "shard": 10,
+      "world_source_dimension": "shard_10",
+      "minecraft_dimension": "etheirys:shard_10",
+      "slot": "reflection_slot",
+      "status": "reserved",
+      "scope": "Extensible reflection slot; regions can be added additively.",
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-01-pre-calamity"
+    },
+    {
+      "id": "etheirys:shard_11",
+      "name": "Eleventh Shard",
+      "kind": "shard",
+      "shard": 11,
+      "world_source_dimension": "shard_11",
+      "minecraft_dimension": "etheirys:shard_11",
+      "slot": "reflection_slot",
+      "status": "reserved",
+      "scope": "Extensible reflection slot; regions can be added additively.",
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-01-pre-calamity"
+    },
+    {
+      "id": "etheirys:shard_12",
+      "name": "Twelfth Shard",
+      "kind": "shard",
+      "shard": 12,
+      "world_source_dimension": "shard_12",
+      "minecraft_dimension": "etheirys:shard_12",
+      "slot": "reflection_slot",
+      "status": "reserved",
+      "scope": "Extensible reflection slot; regions can be added additively.",
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-01-pre-calamity"
+    },
+    {
+      "id": "etheirys:mare_lamentorum",
+      "name": "The Moon (Mare Lamentorum)",
+      "kind": "moon",
+      "world_source_dimension": "moons",
+      "minecraft_dimension": "etheirys:moons",
+      "scope": "Mare Lamentorum at 1:1 local scale. Also reachable in principle via the Source high-altitude space band (y >= 10000).",
+      "linked_space_band": {
+        "dimension": "etheirys:source",
+        "band": "space",
+        "min_y": 10000
+      },
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-00-amaurot"
+    },
+    {
+      "id": "etheirys:ultima_thule",
+      "name": "Ultima Thule (deep space, edge of creation)",
+      "kind": "deep_space",
+      "world_source_dimension": null,
+      "minecraft_dimension": "etheirys:ultima_thule",
+      "scope": "Dead suns at the edge of the universe; reached by the Ragnarok.",
+      "continuous": true,
+      "invisible_walls": false,
+      "open_from_era": "era-01-pre-calamity"
+    }
+  ]
+}

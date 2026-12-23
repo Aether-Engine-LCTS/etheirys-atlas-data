@@ -1,0 +1,464 @@
+{
+  "$schema_note": "Extensible dimensional gateway registry. Each endpoint: {dimension, region, x, y, z}. Add gateways additively; the listed gateways are a lore-grounded foundation, not a limit. Lore grounding reflects storylines as remembered; refine with lore surveys.",
+  "gateways": [
+    {
+      "id": "gw_crystal_tower_crystarium",
+      "name": "Crystal Tower (Mor Dhona) to The Crystarium (The First)",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "crystal_tower",
+        "x": 350000,
+        "y": 90,
+        "z": -330000
+      },
+      "to": {
+        "dimension": "etheirys:first",
+        "region": "crystarium",
+        "x": 0,
+        "y": 92,
+        "z": 0
+      },
+      "kind": "crystal_tower_conduit",
+      "stability": "stable",
+      "bidirectional": true,
+      "eras": [
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Shadowbringers MSQ: the Crystal Tower is carried to the First; the journey to the First begins from the tower in Mor Dhona.",
+      "aether_aspect": "light",
+      "notes": "Primary Source <-> First crossing.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "gw_crystal_tower_world_of_darkness",
+      "name": "Inside the Crystal Tower (Mor Dhona) to the World of Darkness (The Thirteenth)",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "crystal_tower",
+        "x": 350000,
+        "y": 90,
+        "z": -330000
+      },
+      "to": {
+        "dimension": "etheirys:thirteenth",
+        "region": "world_of_darkness",
+        "x": -250000,
+        "y": 60,
+        "z": -200000
+      },
+      "kind": "void_gate",
+      "stability": "stable",
+      "bidirectional": true,
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Crystal Tower alliance raid series (Syrcus Tower / World of Darkness).",
+      "aether_aspect": "void",
+      "notes": "The Void-side gate within the Crystal Tower.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "gw_amdapor_first",
+      "name": "Amdapor (Black Shroud) to The First",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "lost_city_of_amdapor",
+        "x": 260000,
+        "y": 86,
+        "z": 160000
+      },
+      "to": {
+        "dimension": "etheirys:first",
+        "region": "lakeland",
+        "x": 20000,
+        "y": 88,
+        "z": 20000
+      },
+      "kind": "light_aspected_echo",
+      "stability": "dormant",
+      "bidirectional": true,
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Amdapor's white mages and the flood of light; Sin Eater / Light-aspected echoes tied to Amdapor.",
+      "aether_aspect": "light",
+      "notes": "Lore-grounded echo link; destination anchor on the First is a placeholder pending lore survey.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "gw_amdapor_thirteenth",
+      "name": "Amdapor Keep (Black Shroud) to The Thirteenth",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "amdapor_keep",
+        "x": 240000,
+        "y": 90,
+        "z": 130000
+      },
+      "to": {
+        "dimension": "etheirys:thirteenth",
+        "region": "world_of_darkness",
+        "x": -250000,
+        "y": 60,
+        "z": -200000
+      },
+      "kind": "void_rift",
+      "stability": "unstable",
+      "bidirectional": true,
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Amdapor Keep: Diabolos and Voidsent summoned through rifts.",
+      "aether_aspect": "void",
+      "notes": "Voidsent rift.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "gw_tam_tara_thirteenth",
+      "name": "Tam-Tara Deepcroft (Black Shroud) to The Thirteenth",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "tam_tara_deepcroft",
+        "x": 210000,
+        "y": 84,
+        "z": -90000
+      },
+      "to": {
+        "dimension": "etheirys:thirteenth",
+        "region": "zeros_domain",
+        "x": 180000,
+        "y": 70,
+        "z": 120000
+      },
+      "kind": "void_portal",
+      "stability": "unstable",
+      "bidirectional": true,
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Tam-Tara Deepcroft: Lambs of Dalamud cultists summon Voidsent.",
+      "aether_aspect": "void",
+      "notes": "Cultist Void portal concentration.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "gw_blm_voidgate_southern_thanalan",
+      "name": "Black Mage Voidgate (Milvaneth Sacrarium, Southern Thanalan) to The Thirteenth",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "milvaneth_sacrarium",
+        "x": 20000,
+        "y": 70,
+        "z": 540000
+      },
+      "to": {
+        "dimension": "etheirys:thirteenth",
+        "region": "fell_court_of_troia",
+        "x": 0,
+        "y": 72,
+        "z": 0
+      },
+      "kind": "void_gate",
+      "stability": "stable",
+      "bidirectional": true,
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Black Mage job questline: major stable Voidgates (Milvaneth Sacrarium / Southern Thanalan).",
+      "aether_aspect": "void",
+      "notes": "Stable BLM Voidgate anchor.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "gw_dzemael_thirteenth",
+      "name": "Dzemael Darkhold (Coerthas) to The Thirteenth",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "dzemael_darkhold",
+        "x": 100000,
+        "y": 170,
+        "z": -440000
+      },
+      "to": {
+        "dimension": "etheirys:thirteenth",
+        "region": "world_of_darkness",
+        "x": -250000,
+        "y": 60,
+        "z": -200000
+      },
+      "kind": "void_concentration",
+      "stability": "unstable",
+      "bidirectional": true,
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Dzemael Darkhold: Voidsent concentration and Batraal.",
+      "aether_aspect": "void",
+      "notes": "Void concentration.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "gw_alzadaal_troia",
+      "name": "Alzadaal's Legacy / Isle of Haam underwater Voidgate (Thavnair) to the Fell Court of Troia (The Thirteenth)",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "alzadaals_legacy",
+        "x": 1250000,
+        "y": 10,
+        "z": -820000
+      },
+      "to": {
+        "dimension": "etheirys:thirteenth",
+        "region": "fell_court_of_troia",
+        "x": 0,
+        "y": 72,
+        "z": 0
+      },
+      "kind": "void_gate",
+      "stability": "stable",
+      "bidirectional": true,
+      "eras": [
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Endwalker patches MSQ (6.x): the Voidgate beneath the Isle of Haam leads to Troia.",
+      "aether_aspect": "void",
+      "notes": "Primary Source <-> Thirteenth crossing in Endwalker.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "gw_alzadaal_baron",
+      "name": "Alzadaal's Legacy underwater Voidgate (Thavnair) to Zero's Domain / Baron (The Thirteenth)",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "alzadaals_legacy",
+        "x": 1250000,
+        "y": 10,
+        "z": -820000
+      },
+      "to": {
+        "dimension": "etheirys:thirteenth",
+        "region": "baron",
+        "x": 200000,
+        "y": 74,
+        "z": 140000
+      },
+      "kind": "void_gate",
+      "stability": "stable",
+      "bidirectional": true,
+      "eras": [
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Endwalker patches MSQ (6.x): Zero's Domain and Baron beyond the Voidgate.",
+      "aether_aspect": "void",
+      "notes": "Alternate Thirteenth landing.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "gw_babil_mare_lamentorum",
+      "name": "Tower of Babil (Garlemald) to Mare Lamentorum (The Moon)",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "tower_of_babil",
+        "x": 320000,
+        "y": 140,
+        "z": -2350000
+      },
+      "to": {
+        "dimension": "etheirys:mare_lamentorum",
+        "region": "mare_lamentorum",
+        "x": 0,
+        "y": 70,
+        "z": 0
+      },
+      "kind": "lunar_teleporter",
+      "stability": "stable",
+      "bidirectional": true,
+      "eras": [
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Endwalker MSQ: the Tower of Babil leads to the Moon.",
+      "aether_aspect": "astral",
+      "notes": "Also reachable via the Source space band by manual travel in principle.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "gw_lunar_subterrane_red_moon",
+      "name": "Lunar Subterrane (Mare Lamentorum) to the Red Moon (The Thirteenth)",
+      "from": {
+        "dimension": "etheirys:mare_lamentorum",
+        "region": "lunar_subterrane",
+        "x": 40000,
+        "y": 20,
+        "z": -30000
+      },
+      "to": {
+        "dimension": "etheirys:thirteenth",
+        "region": "red_moon",
+        "x": 0,
+        "y": 400,
+        "z": -1500000
+      },
+      "kind": "lunar_void_link",
+      "stability": "conditional",
+      "bidirectional": true,
+      "eras": [
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Dawntrail patches MSQ (7.x): the Moon and Zodiark's prison connect toward the Red Moon / Contramemoria.",
+      "aether_aspect": "void",
+      "notes": "Moon <-> Thirteenth link.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "gw_crystal_tower_elpis_time_rift",
+      "name": "Crystal Tower / Elpis Time Rift (Mor Dhona) to Elpis (era-00-amaurot)",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "crystal_tower",
+        "x": 350000,
+        "y": 90,
+        "z": -330000
+      },
+      "to": {
+        "dimension": "etheirys:source",
+        "region": "elpis",
+        "x": -600000,
+        "y": 1200,
+        "z": -900000
+      },
+      "kind": "time_rift",
+      "stability": "stable",
+      "bidirectional": true,
+      "eras": [
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Endwalker MSQ: the Crystal Tower opens the way back to Elpis.",
+      "aether_aspect": "temporal",
+      "notes": "Time travel to the ancient Source; Elpis exists in era-00-amaurot.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "gw_skydeep_cenote_living_memory",
+      "name": "Skydeep Cenote / Golden City (Yak T'el) to Living Memory",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "golden_city",
+        "x": -5320000,
+        "y": 0,
+        "z": 360000
+      },
+      "to": {
+        "dimension": "etheirys:source",
+        "region": "living_memory",
+        "x": -6400000,
+        "y": 130,
+        "z": -500000
+      },
+      "kind": "reflection_conduit",
+      "stability": "stable",
+      "bidirectional": true,
+      "eras": [
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Dawntrail MSQ: the Golden City beneath Yak T'el and Alexandria's Living Memory.",
+      "aether_aspect": "lightning",
+      "notes": "Ninth Shard reflection tie-in.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "gw_living_memory_ninth",
+      "name": "Living Memory / Solution Nine to Alexandria (Ninth Shard reflection)",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "living_memory",
+        "x": -6400000,
+        "y": 130,
+        "z": -500000
+      },
+      "to": {
+        "dimension": "etheirys:shard_09",
+        "region": "alexandria_ninth",
+        "x": 0,
+        "y": 100,
+        "z": 0
+      },
+      "kind": "reflection_conduit",
+      "stability": "dormant",
+      "bidirectional": true,
+      "eras": [
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Dawntrail: Alexandria originates from the Ninth reflection.",
+      "aether_aspect": "lightning",
+      "notes": "Extensible Ninth slot tie-in.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "gw_ragnarok_ultima_thule",
+      "name": "Ragnarok (Old Sharlayan) to Ultima Thule",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "old_sharlayan",
+        "x": -1800000,
+        "y": 90,
+        "z": -2600000
+      },
+      "to": {
+        "dimension": "etheirys:ultima_thule",
+        "region": "ultima_thule",
+        "x": 0,
+        "y": 80,
+        "z": 0
+      },
+      "kind": "starship_voyage",
+      "stability": "stable",
+      "bidirectional": true,
+      "eras": [
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Endwalker MSQ: the Ragnarok carries the Scions to Ultima Thule.",
+      "aether_aspect": "astral",
+      "notes": "Deep-space crossing.",
+      "coordinate_status": "calibrated_macro_placeholder"
+    }
+  ]
+}

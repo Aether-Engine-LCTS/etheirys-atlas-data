@@ -1,0 +1,21 @@
+{
+  "name": "etheirys-atlas-data",
+  "version": "0.1.0",
+  "description": "Full-world Etheirys geographic atlas (ARR through Dawntrail, The First, The Thirteenth) and lore-grounded dimensional gateways registry. Plain Node ESM, zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./src/atlas.mjs"
+  },
+  "bin": {
+    "etheirys-atlas": "src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "validate": "node src/cli.mjs validate",
+    "summary": "node src/cli.mjs summary"
+  }
+}

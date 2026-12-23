@@ -1,0 +1,1265 @@
+{
+  "$schema_note": "Travel corridors (overland passes, sea lanes, airship routes, caves) connecting regions. Manual travel is always available; zero invisible walls. Endpoint ids are region ids.",
+  "corridors": [
+    {
+      "id": "copperbell_road",
+      "name": "Copperbell road to Ul'dah",
+      "from": "copperbell_mines",
+      "to": "uldah",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "copperbell_western",
+      "name": "Copperbell to Western Thanalan",
+      "from": "copperbell_mines",
+      "to": "western_thanalan",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "uldah_central_thanalan",
+      "name": "Ul'dah to Central Thanalan",
+      "from": "uldah",
+      "to": "central_thanalan",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "uldah_western_thanalan",
+      "name": "Ul'dah to Western Thanalan",
+      "from": "uldah",
+      "to": "western_thanalan",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "central_eastern_thanalan",
+      "name": "Central to Eastern Thanalan",
+      "from": "central_thanalan",
+      "to": "eastern_thanalan",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "central_southern_thanalan",
+      "name": "Central to Southern Thanalan",
+      "from": "central_thanalan",
+      "to": "southern_thanalan",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "central_northern_thanalan",
+      "name": "Central to Northern Thanalan",
+      "from": "central_thanalan",
+      "to": "northern_thanalan",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "southern_sagolii",
+      "name": "Southern Thanalan to Sagolii Desert",
+      "from": "southern_thanalan",
+      "to": "sagolii_desert",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "southern_milvaneth",
+      "name": "Southern Thanalan to Milvaneth Sacrarium",
+      "from": "southern_thanalan",
+      "to": "milvaneth_sacrarium",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "northern_thanalan_south_shroud",
+      "name": "Northern Thanalan to South Shroud",
+      "from": "northern_thanalan",
+      "to": "south_shroud",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "gridania_central_shroud",
+      "name": "Gridania paths",
+      "from": "gridania",
+      "to": "central_shroud",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "central_east_shroud",
+      "name": "Central to East Shroud",
+      "from": "central_shroud",
+      "to": "east_shroud",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "central_south_shroud",
+      "name": "Central to South Shroud",
+      "from": "central_shroud",
+      "to": "south_shroud",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "central_north_shroud",
+      "name": "Central to North Shroud",
+      "from": "central_shroud",
+      "to": "north_shroud",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "central_shroud_tam_tara",
+      "name": "Central Shroud to Tam-Tara Deepcroft",
+      "from": "central_shroud",
+      "to": "tam_tara_deepcroft",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "central_shroud_toto_rak",
+      "name": "Central Shroud to Toto-Rak",
+      "from": "central_shroud",
+      "to": "thousand_maws_of_toto_rak",
+      "mode": "cave",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "south_shroud_amdapor_keep",
+      "name": "South Shroud to Amdapor Keep",
+      "from": "south_shroud",
+      "to": "amdapor_keep",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "amdapor_keep_lost_city",
+      "name": "Amdapor Keep to the Lost City of Amdapor",
+      "from": "amdapor_keep",
+      "to": "lost_city_of_amdapor",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "south_shroud_northern_thanalan_pass",
+      "name": "Shroud to Eastern Thanalan pass",
+      "from": "south_shroud",
+      "to": "eastern_thanalan",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "limsa_lower_la_noscea",
+      "name": "Limsa Lominsa to Lower La Noscea",
+      "from": "limsa_lominsa",
+      "to": "lower_la_noscea",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "limsa_middle_la_noscea",
+      "name": "Limsa Lominsa to Middle La Noscea",
+      "from": "limsa_lominsa",
+      "to": "middle_la_noscea",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "lower_eastern_la_noscea",
+      "name": "Lower to Eastern La Noscea",
+      "from": "lower_la_noscea",
+      "to": "eastern_la_noscea",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "middle_western_la_noscea",
+      "name": "Middle to Western La Noscea",
+      "from": "middle_la_noscea",
+      "to": "western_la_noscea",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "middle_upper_la_noscea",
+      "name": "Middle to Upper La Noscea",
+      "from": "middle_la_noscea",
+      "to": "upper_la_noscea",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "western_outer_la_noscea",
+      "name": "Western to Outer La Noscea",
+      "from": "western_la_noscea",
+      "to": "outer_la_noscea",
+      "mode": "boat",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "limsa_rhotano_sea",
+      "name": "Limsa Lominsa harbour to the Rhotano Sea",
+      "from": "limsa_lominsa",
+      "to": "rhotano_sea",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "rhotano_eastern_la_noscea",
+      "name": "Rhotano Sea to Eastern La Noscea",
+      "from": "rhotano_sea",
+      "to": "eastern_la_noscea",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "rhotano_western_thanalan",
+      "name": "Rhotano Sea to Vesper Bay (Western Thanalan)",
+      "from": "rhotano_sea",
+      "to": "western_thanalan",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "rhotano_strait_merlthor",
+      "name": "Rhotano Sea to the Strait of Merlthor",
+      "from": "rhotano_sea",
+      "to": "strait_of_merlthor",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "strait_merlthor_southern_thanalan",
+      "name": "Strait of Merlthor to Southern Thanalan coast",
+      "from": "strait_of_merlthor",
+      "to": "southern_thanalan",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "strait_merlthor_indigo_deep",
+      "name": "Strait of Merlthor to the Indigo Deep",
+      "from": "strait_of_merlthor",
+      "to": "indigo_deep",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "rhotano_indigo_deep",
+      "name": "Rhotano Sea to the Indigo Deep",
+      "from": "rhotano_sea",
+      "to": "indigo_deep",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "indigo_deep_tuliyollal",
+      "name": "Indigo Deep crossing to Tuliyollal (Tural)",
+      "from": "indigo_deep",
+      "to": "tuliyollal",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "rhotano_amaurot_anchor",
+      "name": "Southern seas to the Amaurot anchor",
+      "from": "rhotano_sea",
+      "to": "amaurot_source_anchor",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "limsa_kugane_sea_lane",
+      "name": "Limsa Lominsa to Kugane sea lane",
+      "from": "limsa_lominsa",
+      "to": "kugane",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "limsa_old_sharlayan_sea_lane",
+      "name": "Limsa Lominsa to Old Sharlayan northern sea lane",
+      "from": "limsa_lominsa",
+      "to": "old_sharlayan",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "thavnair_limsa_sea_lane",
+      "name": "Radz-at-Han to Limsa Lominsa sea lane",
+      "from": "radz_at_han",
+      "to": "limsa_lominsa",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "ruby_sea_kugane_sea_lane",
+      "name": "Ruby Sea to Kugane",
+      "from": "ruby_sea",
+      "to": "kugane",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "thavnair_ruby_sea_lane",
+      "name": "Thavnair to the Ruby Sea",
+      "from": "thavnair",
+      "to": "ruby_sea",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "gridania_uldah_airship",
+      "name": "Gridania to Ul'dah airship",
+      "from": "gridania",
+      "to": "uldah",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "uldah_limsa_airship",
+      "name": "Ul'dah to Limsa Lominsa airship",
+      "from": "uldah",
+      "to": "limsa_lominsa",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "gridania_limsa_airship",
+      "name": "Gridania to Limsa Lominsa airship",
+      "from": "gridania",
+      "to": "limsa_lominsa",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "mor_dhona_airship_uldah",
+      "name": "Revenant's Toll to Ul'dah airship",
+      "from": "revenants_toll",
+      "to": "uldah",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "ishgard_airship_mor_dhona",
+      "name": "Ishgard to Revenant's Toll airship",
+      "from": "ishgard",
+      "to": "revenants_toll",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "sea_of_clouds_azys_lla_airship",
+      "name": "Sea of Clouds to Azys Lla",
+      "from": "sea_of_clouds",
+      "to": "azys_lla",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "tuliyollal_sharlayan_route",
+      "name": "Tural to Old Sharlayan ocean route",
+      "from": "tuliyollal",
+      "to": "old_sharlayan",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "north_shroud_mor_dhona",
+      "name": "North Shroud to Mor Dhona",
+      "from": "north_shroud",
+      "to": "mor_dhona",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "east_shroud_mor_dhona",
+      "name": "East Shroud to Mor Dhona",
+      "from": "east_shroud",
+      "to": "mor_dhona",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "mor_dhona_revenants_toll",
+      "name": "Mor Dhona to Revenant's Toll",
+      "from": "mor_dhona",
+      "to": "revenants_toll",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "mor_dhona_silvertear",
+      "name": "Mor Dhona to Silvertear Falls",
+      "from": "mor_dhona",
+      "to": "silvertear_falls",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "silvertear_crystal_tower",
+      "name": "Silvertear Falls to the Crystal Tower",
+      "from": "silvertear_falls",
+      "to": "crystal_tower",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "mor_dhona_coerthas_central",
+      "name": "Mor Dhona to Coerthas Central Highlands",
+      "from": "mor_dhona",
+      "to": "coerthas_central_highlands",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "north_shroud_coerthas_central",
+      "name": "North Shroud to Coerthas Central Highlands",
+      "from": "north_shroud",
+      "to": "coerthas_central_highlands",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "coerthas_central_ishgard",
+      "name": "Coerthas Central Highlands to Ishgard",
+      "from": "coerthas_central_highlands",
+      "to": "ishgard",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "coerthas_central_dzemael",
+      "name": "Coerthas Central Highlands to Dzemael Darkhold",
+      "from": "coerthas_central_highlands",
+      "to": "dzemael_darkhold",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "ishgard_western_highlands",
+      "name": "Ishgard to Coerthas Western Highlands",
+      "from": "ishgard",
+      "to": "coerthas_western_highlands",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "western_highlands_abalathia",
+      "name": "Western Highlands to Abalathia's Spine",
+      "from": "coerthas_western_highlands",
+      "to": "abalathias_spine",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "abalathia_sea_of_clouds",
+      "name": "Abalathia's Spine to the Sea of Clouds",
+      "from": "abalathias_spine",
+      "to": "sea_of_clouds",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "coerthas_dravanian_forelands",
+      "name": "Coerthas to the Dravanian Forelands",
+      "from": "coerthas_central_highlands",
+      "to": "dravanian_forelands",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "forelands_churning_mists",
+      "name": "Dravanian Forelands to the Churning Mists",
+      "from": "dravanian_forelands",
+      "to": "churning_mists",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "forelands_hinterlands",
+      "name": "Dravanian Forelands to the Hinterlands",
+      "from": "dravanian_forelands",
+      "to": "dravanian_hinterlands",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "hinterlands_idyllshire",
+      "name": "Hinterlands to Idyllshire",
+      "from": "dravanian_hinterlands",
+      "to": "idyllshire",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "churning_mists_hinterlands",
+      "name": "Churning Mists to the Hinterlands",
+      "from": "churning_mists",
+      "to": "dravanian_hinterlands",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "mor_dhona_fringes",
+      "name": "Mor Dhona to the Fringes (Baelsar's Wall pass)",
+      "from": "mor_dhona",
+      "to": "the_fringes",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "east_shroud_fringes",
+      "name": "East Shroud to the Fringes",
+      "from": "east_shroud",
+      "to": "the_fringes",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "fringes_rhalgrs_reach",
+      "name": "The Fringes to Rhalgr's Reach",
+      "from": "the_fringes",
+      "to": "rhalgrs_reach",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "fringes_peaks",
+      "name": "The Fringes to the Peaks",
+      "from": "the_fringes",
+      "to": "the_peaks",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "peaks_lochs",
+      "name": "The Peaks to the Lochs",
+      "from": "the_peaks",
+      "to": "the_lochs",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "fringes_lochs",
+      "name": "The Lochs to the Fringes",
+      "from": "the_lochs",
+      "to": "the_fringes",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "lochs_ala_mhigo",
+      "name": "The Lochs to Ala Mhigo",
+      "from": "the_lochs",
+      "to": "ala_mhigo",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "hinterlands_peaks",
+      "name": "Hinterlands to the Peaks",
+      "from": "dravanian_hinterlands",
+      "to": "the_peaks",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "lochs_dalmasca",
+      "name": "Eastern passes toward Dalmasca",
+      "from": "the_lochs",
+      "to": "dalmasca",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "dalmasca_bozja",
+      "name": "Dalmasca to Bozja",
+      "from": "dalmasca",
+      "to": "bozja",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "dalmasca_ilsabard",
+      "name": "Dalmasca to Ilsabard",
+      "from": "dalmasca",
+      "to": "ilsabard",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "bozja_thavnair",
+      "name": "Bozja to Thavnair",
+      "from": "bozja",
+      "to": "thavnair",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "ruby_sea_yanxia",
+      "name": "Ruby Sea to Yanxia",
+      "from": "ruby_sea",
+      "to": "yanxia",
+      "mode": "boat",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "yanxia_doma",
+      "name": "Yanxia to Doma",
+      "from": "yanxia",
+      "to": "doma",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "yanxia_azim_steppe",
+      "name": "Yanxia to the Azim Steppe",
+      "from": "yanxia",
+      "to": "azim_steppe",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "azim_steppe_ilsabard",
+      "name": "Azim Steppe western approaches to Ilsabard",
+      "from": "azim_steppe",
+      "to": "ilsabard",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "kugane_hingashi",
+      "name": "Kugane to Hingashi",
+      "from": "kugane",
+      "to": "hingashi",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "ilsabard_garlemald",
+      "name": "Ilsabard to Garlemald",
+      "from": "ilsabard",
+      "to": "garlemald",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "garlemald_tower_of_babil",
+      "name": "Garlemald to the Tower of Babil",
+      "from": "garlemald",
+      "to": "tower_of_babil",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "thavnair_radz",
+      "name": "Thavnair to Radz-at-Han",
+      "from": "thavnair",
+      "to": "radz_at_han",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "thavnair_isle_of_haam",
+      "name": "Thavnair to the Isle of Haam",
+      "from": "thavnair",
+      "to": "isle_of_haam",
+      "mode": "boat",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "isle_of_haam_alzadaal",
+      "name": "Isle of Haam to Alzadaal's Legacy (dive)",
+      "from": "isle_of_haam",
+      "to": "alzadaals_legacy",
+      "mode": "boat",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "old_sharlayan_ilsabard",
+      "name": "Old Sharlayan to Ilsabard",
+      "from": "old_sharlayan",
+      "to": "ilsabard",
+      "mode": "sea_lane",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "mare_bestways",
+      "name": "Mare Lamentorum to Bestways Burrow",
+      "from": "mare_lamentorum",
+      "to": "bestways_burrow",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "mare_watchers_palace",
+      "name": "Mare Lamentorum to the Watcher's Palace",
+      "from": "mare_lamentorum",
+      "to": "watchers_palace",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "mare_lunar_subterrane",
+      "name": "Mare Lamentorum to the Lunar Subterrane",
+      "from": "mare_lamentorum",
+      "to": "lunar_subterrane",
+      "mode": "cave",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "yok_tuliyollal",
+      "name": "Yok Tural to Tuliyollal",
+      "from": "yok_tural",
+      "to": "tuliyollal",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "tuliyollal_urqopacha",
+      "name": "Tuliyollal to Urqopacha",
+      "from": "tuliyollal",
+      "to": "urqopacha",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "tuliyollal_kozamauka",
+      "name": "Tuliyollal to Kozama'uka",
+      "from": "tuliyollal",
+      "to": "kozamauka",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "kozamauka_yak_tel",
+      "name": "Kozama'uka to Yak T'el",
+      "from": "kozamauka",
+      "to": "yak_tel",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "urqopacha_yak_tel",
+      "name": "Urqopacha to Yak T'el",
+      "from": "urqopacha",
+      "to": "yak_tel",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "yak_tel_skydeep_cenote",
+      "name": "Yak T'el to Skydeep Cenote",
+      "from": "yak_tel",
+      "to": "skydeep_cenote",
+      "mode": "cave",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "skydeep_cenote_golden_city",
+      "name": "Skydeep Cenote to the Golden City",
+      "from": "skydeep_cenote",
+      "to": "golden_city",
+      "mode": "cave",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "yak_tel_shaaloani",
+      "name": "Yok Tural to Xak Tural pass",
+      "from": "yak_tel",
+      "to": "shaaloani",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "shaaloani_heritage_found",
+      "name": "Shaaloani to Heritage Found",
+      "from": "shaaloani",
+      "to": "heritage_found",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "heritage_found_solution_nine",
+      "name": "Heritage Found to Solution Nine",
+      "from": "heritage_found",
+      "to": "solution_nine",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "solution_nine_living_memory",
+      "name": "Solution Nine to Living Memory",
+      "from": "solution_nine",
+      "to": "living_memory",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "xak_shaaloani",
+      "name": "Xak Tural to Shaaloani",
+      "from": "xak_tural",
+      "to": "shaaloani",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "crystarium_lakeland",
+      "name": "Crystarium to Lakeland",
+      "from": "crystarium",
+      "to": "lakeland",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "lakeland_kholusia",
+      "name": "Lakeland to Kholusia",
+      "from": "lakeland",
+      "to": "kholusia",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "kholusia_eulmore",
+      "name": "Kholusia to Eulmore",
+      "from": "kholusia",
+      "to": "eulmore",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "kholusia_mt_gulg",
+      "name": "Kholusia to Mt. Gulg",
+      "from": "kholusia",
+      "to": "mt_gulg",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "lakeland_amh_araeng",
+      "name": "Lakeland to Amh Araeng",
+      "from": "lakeland",
+      "to": "amh_araeng",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "lakeland_il_mheg",
+      "name": "Lakeland to Il Mheg",
+      "from": "lakeland",
+      "to": "il_mheg",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "lakeland_raktika",
+      "name": "Lakeland to the Rak'tika Greatwood",
+      "from": "lakeland",
+      "to": "raktika_greatwood",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "amh_araeng_tempest",
+      "name": "Amh Araeng to the Tempest",
+      "from": "amh_araeng",
+      "to": "the_tempest",
+      "mode": "boat",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "tempest_amaurot",
+      "name": "The Tempest to Amaurot",
+      "from": "the_tempest",
+      "to": "amaurot_tempest",
+      "mode": "boat",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "il_mheg_empty",
+      "name": "Il Mheg to The Empty",
+      "from": "il_mheg",
+      "to": "the_empty",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "empty_flood_expanse",
+      "name": "The Empty to the Flood-of-Light expanse",
+      "from": "the_empty",
+      "to": "flood_of_light_expanse",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "troia_zeros_domain",
+      "name": "Troia to Zero's Domain",
+      "from": "fell_court_of_troia",
+      "to": "zeros_domain",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "zeros_domain_baron",
+      "name": "Zero's Domain to Baron",
+      "from": "zeros_domain",
+      "to": "baron",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "troia_world_of_darkness",
+      "name": "Troia lands to the World of Darkness",
+      "from": "fell_court_of_troia",
+      "to": "world_of_darkness",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "troia_red_moon",
+      "name": "Void passage toward the Red Moon",
+      "from": "fell_court_of_troia",
+      "to": "red_moon",
+      "mode": "void_passage",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "red_moon_contramemoria",
+      "name": "Red Moon to Contramemoria",
+      "from": "red_moon",
+      "to": "contramemoria",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "thanalan_area",
+      "name": "thanalan area link",
+      "from": "thanalan",
+      "to": "central_thanalan",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "black_shroud_area",
+      "name": "black_shroud area link",
+      "from": "black_shroud",
+      "to": "central_shroud",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "vylbrand_area",
+      "name": "vylbrand area link",
+      "from": "vylbrand",
+      "to": "lower_la_noscea",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "coerthas_area",
+      "name": "coerthas area link",
+      "from": "coerthas",
+      "to": "coerthas_central_highlands",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "gyr_abania_area",
+      "name": "gyr_abania area link",
+      "from": "gyr_abania",
+      "to": "the_fringes",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "othard_area",
+      "name": "othard area link",
+      "from": "othard",
+      "to": "yanxia",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "tural_area",
+      "name": "tural area link",
+      "from": "tural",
+      "to": "yok_tural",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "norvrandt_area",
+      "name": "norvrandt area link",
+      "from": "norvrandt",
+      "to": "lakeland",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "void_troia_lands_area",
+      "name": "void_troia_lands area link",
+      "from": "void_troia_lands",
+      "to": "fell_court_of_troia",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    }
+  ]
+}

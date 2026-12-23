@@ -1,0 +1,3386 @@
+{
+  "$schema_note": "Full-world geographic regions. center uses 1 block = 1 meter, x east, z south, y up. All numeric coordinates/elevations are calibrated macro-scale placeholders ready for refinement against lore measurements. The list is an extensible foundation, not a limit: add regions additively.",
+  "scale": {
+    "blocks_per_meter": 1,
+    "horizontal_axes": {
+      "x": "east",
+      "z": "south"
+    },
+    "vertical_axis": "y (up), blocks",
+    "sea_level": 63,
+    "note": "Same 1:1 convention as etheirys-world-source layer0/world.json."
+  },
+  "minecraft_world_border": {
+    "min": -29999984,
+    "max": 29999984,
+    "note": "Minecraft Java world border limit; atlas coordinates must stay inside."
+  },
+  "regions": [
+    {
+      "id": "thanalan",
+      "name": "Thanalan",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "macro_region",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 60000,
+        "y": 78,
+        "z": 380000
+      },
+      "radius_m": 260000,
+      "biome": "arid_desert_badlands",
+      "elevation_band": "surface",
+      "elevation_m": 78,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "world_source_region": "thanalan"
+    },
+    {
+      "id": "uldah",
+      "name": "Ul'dah",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "city",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 60000,
+        "y": 78,
+        "z": 380000
+      },
+      "radius_m": 4000,
+      "biome": "arid_city",
+      "elevation_band": "surface",
+      "elevation_m": 78,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "thanalan",
+      "world_source_landmark": "uldah"
+    },
+    {
+      "id": "copperbell_mines",
+      "name": "Copperbell Mines",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "mine",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 10000,
+        "y": 96,
+        "z": 330000
+      },
+      "radius_m": 2500,
+      "biome": "mine_caverns",
+      "elevation_band": "subsurface",
+      "elevation_m": 96,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "western_thanalan",
+      "world_source_landmark": "copperbell_mines"
+    },
+    {
+      "id": "western_thanalan",
+      "name": "Western Thanalan",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -20000,
+        "y": 84,
+        "z": 340000
+      },
+      "radius_m": 70000,
+      "biome": "arid_canyon",
+      "elevation_band": "surface",
+      "elevation_m": 84,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "thanalan"
+    },
+    {
+      "id": "central_thanalan",
+      "name": "Central Thanalan",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 90000,
+        "y": 80,
+        "z": 360000
+      },
+      "radius_m": 60000,
+      "biome": "arid_steppe",
+      "elevation_band": "surface",
+      "elevation_m": 80,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "thanalan"
+    },
+    {
+      "id": "eastern_thanalan",
+      "name": "Eastern Thanalan",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 200000,
+        "y": 80,
+        "z": 400000
+      },
+      "radius_m": 70000,
+      "biome": "arid_salt_flats",
+      "elevation_band": "surface",
+      "elevation_m": 80,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "thanalan"
+    },
+    {
+      "id": "southern_thanalan",
+      "name": "Southern Thanalan",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 40000,
+        "y": 76,
+        "z": 500000
+      },
+      "radius_m": 70000,
+      "biome": "arid_desert",
+      "elevation_band": "surface",
+      "elevation_m": 76,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "thanalan"
+    },
+    {
+      "id": "northern_thanalan",
+      "name": "Northern Thanalan",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 120000,
+        "y": 86,
+        "z": 250000
+      },
+      "radius_m": 60000,
+      "biome": "scrub_highland",
+      "elevation_band": "surface",
+      "elevation_m": 86,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "thanalan"
+    },
+    {
+      "id": "sagolii_desert",
+      "name": "Sagolii Desert",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -10000,
+        "y": 72,
+        "z": 580000
+      },
+      "radius_m": 60000,
+      "biome": "sand_desert",
+      "elevation_band": "surface",
+      "elevation_m": 72,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "southern_thanalan"
+    },
+    {
+      "id": "milvaneth_sacrarium",
+      "name": "Milvaneth Sacrarium (Black Mage Voidgate anchor)",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "dungeon",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 20000,
+        "y": 70,
+        "z": 540000
+      },
+      "radius_m": 1500,
+      "biome": "ruined_temple",
+      "elevation_band": "surface",
+      "elevation_m": 70,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "southern_thanalan",
+      "notes": "Black Mage questline Voidgate site."
+    },
+    {
+      "id": "black_shroud",
+      "name": "The Black Shroud",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "macro_region",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 180000,
+        "y": 82,
+        "z": -40000
+      },
+      "radius_m": 220000,
+      "biome": "temperate_forest",
+      "elevation_band": "surface",
+      "elevation_m": 82,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "world_source_region": "black_shroud"
+    },
+    {
+      "id": "gridania",
+      "name": "Gridania",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "city",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 180000,
+        "y": 82,
+        "z": -40000
+      },
+      "radius_m": 4000,
+      "biome": "forest_city",
+      "elevation_band": "surface",
+      "elevation_m": 82,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "central_shroud",
+      "world_source_landmark": "gridania"
+    },
+    {
+      "id": "central_shroud",
+      "name": "Central Shroud",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 190000,
+        "y": 82,
+        "z": -30000
+      },
+      "radius_m": 60000,
+      "biome": "temperate_forest",
+      "elevation_band": "surface",
+      "elevation_m": 82,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "black_shroud"
+    },
+    {
+      "id": "east_shroud",
+      "name": "East Shroud",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 300000,
+        "y": 84,
+        "z": -20000
+      },
+      "radius_m": 60000,
+      "biome": "temperate_forest",
+      "elevation_band": "surface",
+      "elevation_m": 84,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "black_shroud"
+    },
+    {
+      "id": "south_shroud",
+      "name": "South Shroud",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 200000,
+        "y": 84,
+        "z": 90000
+      },
+      "radius_m": 60000,
+      "biome": "temperate_forest",
+      "elevation_band": "surface",
+      "elevation_m": 84,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "black_shroud"
+    },
+    {
+      "id": "north_shroud",
+      "name": "North Shroud",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 210000,
+        "y": 86,
+        "z": -150000
+      },
+      "radius_m": 60000,
+      "biome": "temperate_forest",
+      "elevation_band": "surface",
+      "elevation_m": 86,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "black_shroud"
+    },
+    {
+      "id": "tam_tara_deepcroft",
+      "name": "The Tam-Tara Deepcroft",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "dungeon",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 210000,
+        "y": 84,
+        "z": -90000
+      },
+      "radius_m": 1500,
+      "biome": "burial_catacomb",
+      "elevation_band": "deep_strata",
+      "elevation_m": 84,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "central_shroud",
+      "world_source_landmark": "tam_tara_deepcroft",
+      "notes": "Void-aspected cult activity; a Thirteenth access point."
+    },
+    {
+      "id": "amdapor_keep",
+      "name": "Amdapor Keep",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "dungeon",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 240000,
+        "y": 90,
+        "z": 130000
+      },
+      "radius_m": 2000,
+      "biome": "ancient_ruin",
+      "elevation_band": "surface",
+      "elevation_m": 90,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "south_shroud"
+    },
+    {
+      "id": "lost_city_of_amdapor",
+      "name": "The Lost City of Amdapor",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "dungeon",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 260000,
+        "y": 86,
+        "z": 160000
+      },
+      "radius_m": 3000,
+      "biome": "ancient_ruin",
+      "elevation_band": "surface",
+      "elevation_m": 86,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "south_shroud"
+    },
+    {
+      "id": "thousand_maws_of_toto_rak",
+      "name": "The Thousand Maws of Toto-Rak",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "dungeon",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 150000,
+        "y": 80,
+        "z": 20000
+      },
+      "radius_m": 1500,
+      "biome": "deep_cavern",
+      "elevation_band": "deep_strata",
+      "elevation_m": 80,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "central_shroud",
+      "world_source_landmark": "toto_rak"
+    },
+    {
+      "id": "vylbrand",
+      "name": "Vylbrand (La Noscea)",
+      "dimension": "etheirys:source",
+      "continent": "vylbrand",
+      "kind": "macro_region",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -640000,
+        "y": 84,
+        "z": 120000
+      },
+      "radius_m": 200000,
+      "biome": "coastal_limestone",
+      "elevation_band": "surface",
+      "elevation_m": 84,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "world_source_region": "vylbrand"
+    },
+    {
+      "id": "limsa_lominsa",
+      "name": "Limsa Lominsa",
+      "dimension": "etheirys:source",
+      "continent": "vylbrand",
+      "kind": "city",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -640000,
+        "y": 84,
+        "z": 120000
+      },
+      "radius_m": 4000,
+      "biome": "harbor_city",
+      "elevation_band": "surface",
+      "elevation_m": 84,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "lower_la_noscea",
+      "world_source_landmark": "limsa_lominsa"
+    },
+    {
+      "id": "lower_la_noscea",
+      "name": "Lower La Noscea",
+      "dimension": "etheirys:source",
+      "continent": "vylbrand",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -620000,
+        "y": 80,
+        "z": 150000
+      },
+      "radius_m": 50000,
+      "biome": "coastal_grassland",
+      "elevation_band": "surface",
+      "elevation_m": 80,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "vylbrand"
+    },
+    {
+      "id": "middle_la_noscea",
+      "name": "Middle La Noscea",
+      "dimension": "etheirys:source",
+      "continent": "vylbrand",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -600000,
+        "y": 86,
+        "z": 80000
+      },
+      "radius_m": 50000,
+      "biome": "coastal_grassland",
+      "elevation_band": "surface",
+      "elevation_m": 86,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "vylbrand"
+    },
+    {
+      "id": "eastern_la_noscea",
+      "name": "Eastern La Noscea",
+      "dimension": "etheirys:source",
+      "continent": "vylbrand",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -540000,
+        "y": 78,
+        "z": 170000
+      },
+      "radius_m": 50000,
+      "biome": "coastal_wetland",
+      "elevation_band": "surface",
+      "elevation_m": 78,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "vylbrand"
+    },
+    {
+      "id": "western_la_noscea",
+      "name": "Western La Noscea",
+      "dimension": "etheirys:source",
+      "continent": "vylbrand",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -720000,
+        "y": 84,
+        "z": 110000
+      },
+      "radius_m": 50000,
+      "biome": "coastal_cliff",
+      "elevation_band": "surface",
+      "elevation_m": 84,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "vylbrand"
+    },
+    {
+      "id": "upper_la_noscea",
+      "name": "Upper La Noscea",
+      "dimension": "etheirys:source",
+      "continent": "vylbrand",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -660000,
+        "y": 110,
+        "z": 20000
+      },
+      "radius_m": 50000,
+      "biome": "highland_coast",
+      "elevation_band": "surface",
+      "elevation_m": 110,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "vylbrand"
+    },
+    {
+      "id": "outer_la_noscea",
+      "name": "Outer La Noscea",
+      "dimension": "etheirys:source",
+      "continent": "vylbrand",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -740000,
+        "y": 76,
+        "z": 220000
+      },
+      "radius_m": 50000,
+      "biome": "tropical_isle",
+      "elevation_band": "surface",
+      "elevation_m": 76,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "vylbrand"
+    },
+    {
+      "id": "coerthas",
+      "name": "Coerthas",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "macro_region",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 40000,
+        "y": 190,
+        "z": -520000
+      },
+      "radius_m": 240000,
+      "biome": "snowy_highland",
+      "elevation_band": "surface",
+      "elevation_m": 190,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "world_source_region": "coerthas"
+    },
+    {
+      "id": "coerthas_central_highlands",
+      "name": "Coerthas Central Highlands",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 60000,
+        "y": 180,
+        "z": -480000
+      },
+      "radius_m": 90000,
+      "biome": "snowy_highland",
+      "elevation_band": "surface",
+      "elevation_m": 180,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "coerthas"
+    },
+    {
+      "id": "dzemael_darkhold",
+      "name": "Dzemael Darkhold",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "dungeon",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 100000,
+        "y": 170,
+        "z": -440000
+      },
+      "radius_m": 2000,
+      "biome": "fortress_cavern",
+      "elevation_band": "subsurface",
+      "elevation_m": 170,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "coerthas_central_highlands",
+      "notes": "Voidsent presence (Batraal)."
+    },
+    {
+      "id": "mor_dhona",
+      "name": "Mor Dhona",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 300000,
+        "y": 90,
+        "z": -290000
+      },
+      "radius_m": 70000,
+      "biome": "crystallized_wasteland",
+      "elevation_band": "surface",
+      "elevation_m": 90,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "revenants_toll",
+      "name": "Revenant's Toll",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "settlement",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 300000,
+        "y": 90,
+        "z": -290000
+      },
+      "radius_m": 2000,
+      "biome": "crystallized_wasteland",
+      "elevation_band": "surface",
+      "elevation_m": 90,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "mor_dhona"
+    },
+    {
+      "id": "silvertear_falls",
+      "name": "Silvertear Falls",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "landmark",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 330000,
+        "y": 86,
+        "z": -320000
+      },
+      "radius_m": 4000,
+      "biome": "crystallized_lake",
+      "elevation_band": "surface",
+      "elevation_m": 86,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "mor_dhona"
+    },
+    {
+      "id": "crystal_tower",
+      "name": "The Crystal Tower",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "landmark",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 350000,
+        "y": 90,
+        "z": -330000
+      },
+      "radius_m": 3000,
+      "biome": "crystal_spire",
+      "elevation_band": "surface_to_sky",
+      "elevation_m": 90,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "mor_dhona",
+      "notes": "Gateway nexus: The First (Syrcus/Crystal Tower), the Thirteenth (World of Darkness) and Elpis (time rift)."
+    },
+    {
+      "id": "rhotano_sea",
+      "name": "The Rhotano Sea",
+      "dimension": "etheirys:source",
+      "continent": "seas",
+      "kind": "sea",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-00-amaurot",
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -350000,
+        "y": 63,
+        "z": 250000
+      },
+      "radius_m": 200000,
+      "biome": "ocean",
+      "elevation_band": "sea_surface",
+      "elevation_m": 63,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "strait_of_merlthor",
+      "name": "The Strait of Merlthor",
+      "dimension": "etheirys:source",
+      "continent": "seas",
+      "kind": "sea",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-00-amaurot",
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -380000,
+        "y": 63,
+        "z": 400000
+      },
+      "radius_m": 120000,
+      "biome": "ocean",
+      "elevation_band": "sea_surface",
+      "elevation_m": 63,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "indigo_deep",
+      "name": "The Indigo Deep",
+      "dimension": "etheirys:source",
+      "continent": "seas",
+      "kind": "sea",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-00-amaurot",
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -2500000,
+        "y": 63,
+        "z": 300000
+      },
+      "radius_m": 1400000,
+      "biome": "deep_ocean",
+      "elevation_band": "sea_surface",
+      "elevation_m": 63,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "notes": "Ocean between Tural (west) and Aldenard / Vylbrand (east)."
+    },
+    {
+      "id": "amaurot_source_anchor",
+      "name": "Amaurot (pre-Sundering anchor, Source)",
+      "dimension": "etheirys:source",
+      "continent": "seas",
+      "kind": "lost_city",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-00-amaurot",
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -900000,
+        "y": 30,
+        "z": 700000
+      },
+      "radius_m": 20000,
+      "biome": "sunken_ruin",
+      "elevation_band": "underwater",
+      "elevation_m": 30,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "world_source_landmark": "amaurot"
+    },
+    {
+      "id": "ishgard",
+      "name": "Ishgard / Foundation",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "city",
+      "expansion": "HW",
+      "expansions_present": [
+        "HW"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 40000,
+        "y": 190,
+        "z": -520000
+      },
+      "radius_m": 5000,
+      "biome": "snowy_city",
+      "elevation_band": "surface",
+      "elevation_m": 190,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "coerthas_central_highlands",
+      "world_source_landmark": "ishgard"
+    },
+    {
+      "id": "coerthas_western_highlands",
+      "name": "Coerthas Western Highlands",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "HW",
+      "expansions_present": [
+        "HW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -180000,
+        "y": 200,
+        "z": -620000
+      },
+      "radius_m": 100000,
+      "biome": "snowy_highland",
+      "elevation_band": "surface",
+      "elevation_m": 200,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "coerthas"
+    },
+    {
+      "id": "abalathias_spine",
+      "name": "Abalathia's Spine",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "macro_region",
+      "expansion": "HW",
+      "expansions_present": [
+        "HW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -50000,
+        "y": 500,
+        "z": -820000
+      },
+      "radius_m": 180000,
+      "biome": "mountain_spine_sky",
+      "elevation_band": "cloud_airship",
+      "elevation_m": 500,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "sea_of_clouds",
+      "name": "The Sea of Clouds",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "sky_islands",
+      "expansion": "HW",
+      "expansions_present": [
+        "HW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -100000,
+        "y": 650,
+        "z": -850000
+      },
+      "radius_m": 120000,
+      "biome": "sky_islands",
+      "elevation_band": "cloud_airship",
+      "elevation_m": 650,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "abalathias_spine"
+    },
+    {
+      "id": "azys_lla",
+      "name": "Azys Lla",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "floating_continent",
+      "expansion": "HW",
+      "expansions_present": [
+        "HW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 250000,
+        "y": 900,
+        "z": -1300000
+      },
+      "radius_m": 120000,
+      "biome": "allagan_floating_continent",
+      "elevation_band": "cloud_airship",
+      "elevation_m": 900,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "dravanian_forelands",
+      "name": "The Dravanian Forelands",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "HW",
+      "expansions_present": [
+        "HW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 400000,
+        "y": 150,
+        "z": -600000
+      },
+      "radius_m": 100000,
+      "biome": "highland_forest",
+      "elevation_band": "surface",
+      "elevation_m": 150,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "churning_mists",
+      "name": "The Churning Mists",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "sky_islands",
+      "expansion": "HW",
+      "expansions_present": [
+        "HW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 500000,
+        "y": 700,
+        "z": -750000
+      },
+      "radius_m": 100000,
+      "biome": "sky_islands",
+      "elevation_band": "cloud_airship",
+      "elevation_m": 700,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "dravanian_hinterlands",
+      "name": "The Dravanian Hinterlands",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "HW",
+      "expansions_present": [
+        "HW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 600000,
+        "y": 180,
+        "z": -520000
+      },
+      "radius_m": 100000,
+      "biome": "highland_moor",
+      "elevation_band": "surface",
+      "elevation_m": 180,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "idyllshire",
+      "name": "Idyllshire",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "settlement",
+      "expansion": "HW",
+      "expansions_present": [
+        "HW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 600000,
+        "y": 180,
+        "z": -520000
+      },
+      "radius_m": 2500,
+      "biome": "goblin_settlement",
+      "elevation_band": "surface",
+      "elevation_m": 180,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "dravanian_hinterlands"
+    },
+    {
+      "id": "gyr_abania",
+      "name": "Gyr Abania",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "macro_region",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 850000,
+        "y": 160,
+        "z": -100000
+      },
+      "radius_m": 260000,
+      "biome": "arid_mountain",
+      "elevation_band": "surface",
+      "elevation_m": 160,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "rhalgrs_reach",
+      "name": "Rhalgr's Reach",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "settlement",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 700000,
+        "y": 170,
+        "z": -60000
+      },
+      "radius_m": 2500,
+      "biome": "canyon_sanctuary",
+      "elevation_band": "surface",
+      "elevation_m": 170,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "the_fringes"
+    },
+    {
+      "id": "the_fringes",
+      "name": "The Fringes",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 700000,
+        "y": 150,
+        "z": -20000
+      },
+      "radius_m": 80000,
+      "biome": "arid_canyon",
+      "elevation_band": "surface",
+      "elevation_m": 150,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "gyr_abania"
+    },
+    {
+      "id": "the_peaks",
+      "name": "The Peaks",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 820000,
+        "y": 220,
+        "z": -160000
+      },
+      "radius_m": 80000,
+      "biome": "arid_mountain",
+      "elevation_band": "surface",
+      "elevation_m": 220,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "gyr_abania"
+    },
+    {
+      "id": "the_lochs",
+      "name": "The Lochs",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 950000,
+        "y": 120,
+        "z": -60000
+      },
+      "radius_m": 80000,
+      "biome": "salt_lake",
+      "elevation_band": "surface",
+      "elevation_m": 120,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "gyr_abania"
+    },
+    {
+      "id": "ala_mhigo",
+      "name": "Ala Mhigo",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "city",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 1000000,
+        "y": 150,
+        "z": -100000
+      },
+      "radius_m": 5000,
+      "biome": "mountain_city",
+      "elevation_band": "surface",
+      "elevation_m": 150,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "the_lochs"
+    },
+    {
+      "id": "othard",
+      "name": "Othard",
+      "dimension": "etheirys:source",
+      "continent": "othard",
+      "kind": "macro_region",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 4200000,
+        "y": 100,
+        "z": -600000
+      },
+      "radius_m": 1200000,
+      "biome": "varied_continental",
+      "elevation_band": "surface",
+      "elevation_m": 100,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "ruby_sea",
+      "name": "The Ruby Sea",
+      "dimension": "etheirys:source",
+      "continent": "othard",
+      "kind": "sea",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 3900000,
+        "y": 63,
+        "z": -100000
+      },
+      "radius_m": 250000,
+      "biome": "island_sea",
+      "elevation_band": "sea_surface",
+      "elevation_m": 63,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "othard"
+    },
+    {
+      "id": "yanxia",
+      "name": "Yanxia",
+      "dimension": "etheirys:source",
+      "continent": "othard",
+      "kind": "zone",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 4200000,
+        "y": 90,
+        "z": -500000
+      },
+      "radius_m": 200000,
+      "biome": "river_valley",
+      "elevation_band": "surface",
+      "elevation_m": 90,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "othard"
+    },
+    {
+      "id": "doma",
+      "name": "Doma",
+      "dimension": "etheirys:source",
+      "continent": "othard",
+      "kind": "city",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 4250000,
+        "y": 90,
+        "z": -520000
+      },
+      "radius_m": 4000,
+      "biome": "river_city",
+      "elevation_band": "surface",
+      "elevation_m": 90,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "yanxia"
+    },
+    {
+      "id": "azim_steppe",
+      "name": "The Azim Steppe",
+      "dimension": "etheirys:source",
+      "continent": "othard",
+      "kind": "zone",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 4500000,
+        "y": 160,
+        "z": -1000000
+      },
+      "radius_m": 300000,
+      "biome": "grass_steppe",
+      "elevation_band": "surface",
+      "elevation_m": 160,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "othard"
+    },
+    {
+      "id": "hingashi",
+      "name": "Hingashi",
+      "dimension": "etheirys:source",
+      "continent": "hingashi",
+      "kind": "macro_region",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 6400000,
+        "y": 80,
+        "z": -300000
+      },
+      "radius_m": 400000,
+      "biome": "island_temperate",
+      "elevation_band": "surface",
+      "elevation_m": 80,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "kugane",
+      "name": "Kugane",
+      "dimension": "etheirys:source",
+      "continent": "hingashi",
+      "kind": "city",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 6300000,
+        "y": 70,
+        "z": -250000
+      },
+      "radius_m": 4000,
+      "biome": "harbor_city",
+      "elevation_band": "surface",
+      "elevation_m": 70,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "hingashi"
+    },
+    {
+      "id": "dalmasca",
+      "name": "Dalmasca",
+      "dimension": "etheirys:source",
+      "continent": "ilsabard",
+      "kind": "zone",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 1700000,
+        "y": 100,
+        "z": -1600000
+      },
+      "radius_m": 200000,
+      "biome": "arid_desert",
+      "elevation_band": "surface",
+      "elevation_m": 100,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "notes": "Southern Ilsabard anchor (Bozjan southern front)."
+    },
+    {
+      "id": "bozja",
+      "name": "Bozja",
+      "dimension": "etheirys:source",
+      "continent": "ilsabard",
+      "kind": "zone",
+      "expansion": "SB",
+      "expansions_present": [
+        "SB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 1900000,
+        "y": 100,
+        "z": -1500000
+      },
+      "radius_m": 150000,
+      "biome": "arid_ruins",
+      "elevation_band": "surface",
+      "elevation_m": 100,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "notes": "Southern Ilsabard anchor."
+    },
+    {
+      "id": "old_sharlayan",
+      "name": "Old Sharlayan",
+      "dimension": "etheirys:source",
+      "continent": "northern_isles",
+      "kind": "city",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -1800000,
+        "y": 90,
+        "z": -2600000
+      },
+      "radius_m": 120000,
+      "biome": "northern_isle_scholar_city",
+      "elevation_band": "surface",
+      "elevation_m": 90,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "thavnair",
+      "name": "Thavnair",
+      "dimension": "etheirys:source",
+      "continent": "thavnair",
+      "kind": "macro_region",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 1400000,
+        "y": 76,
+        "z": -700000
+      },
+      "radius_m": 250000,
+      "biome": "tropical_isle",
+      "elevation_band": "surface",
+      "elevation_m": 76,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "radz_at_han",
+      "name": "Radz-at-Han",
+      "dimension": "etheirys:source",
+      "continent": "thavnair",
+      "kind": "city",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 1400000,
+        "y": 78,
+        "z": -700000
+      },
+      "radius_m": 4000,
+      "biome": "tropical_city",
+      "elevation_band": "surface",
+      "elevation_m": 78,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "thavnair"
+    },
+    {
+      "id": "isle_of_haam",
+      "name": "The Isle of Haam",
+      "dimension": "etheirys:source",
+      "continent": "thavnair",
+      "kind": "island",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 1250000,
+        "y": 66,
+        "z": -820000
+      },
+      "radius_m": 20000,
+      "biome": "tropical_isle",
+      "elevation_band": "surface",
+      "elevation_m": 66,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "thavnair"
+    },
+    {
+      "id": "alzadaals_legacy",
+      "name": "Alzadaal's Legacy",
+      "dimension": "etheirys:source",
+      "continent": "thavnair",
+      "kind": "dungeon",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 1250000,
+        "y": 10,
+        "z": -820000
+      },
+      "radius_m": 3000,
+      "biome": "underwater_ruin",
+      "elevation_band": "underwater",
+      "elevation_m": 10,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "isle_of_haam",
+      "notes": "Underwater Voidgate to the Thirteenth."
+    },
+    {
+      "id": "ilsabard",
+      "name": "Ilsabard",
+      "dimension": "etheirys:source",
+      "continent": "ilsabard",
+      "kind": "macro_region",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 600000,
+        "y": 130,
+        "z": -2600000
+      },
+      "radius_m": 1500000,
+      "biome": "northern_continental",
+      "elevation_band": "surface",
+      "elevation_m": 130,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "garlemald",
+      "name": "Garlemald",
+      "dimension": "etheirys:source",
+      "continent": "ilsabard",
+      "kind": "zone",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 300000,
+        "y": 140,
+        "z": -2400000
+      },
+      "radius_m": 250000,
+      "biome": "frozen_tundra",
+      "elevation_band": "surface",
+      "elevation_m": 140,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "ilsabard",
+      "world_source_landmark": "garlemald"
+    },
+    {
+      "id": "tower_of_babil",
+      "name": "The Tower of Babil",
+      "dimension": "etheirys:source",
+      "continent": "ilsabard",
+      "kind": "landmark",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 320000,
+        "y": 140,
+        "z": -2350000
+      },
+      "radius_m": 3000,
+      "biome": "frozen_tundra",
+      "elevation_band": "surface_to_sky",
+      "elevation_m": 140,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "garlemald",
+      "notes": "Garlean tower used to reach the Moon."
+    },
+    {
+      "id": "elpis",
+      "name": "Elpis",
+      "dimension": "etheirys:source",
+      "continent": "ancient_sky",
+      "kind": "floating_ancient_zone",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-00-amaurot"
+      ],
+      "center": {
+        "x": -600000,
+        "y": 1200,
+        "z": -900000
+      },
+      "radius_m": 80000,
+      "biome": "ancient_paradise_isles",
+      "elevation_band": "upper_sky",
+      "elevation_m": 1200,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "notes": "Ancient Source research facility in era-00-amaurot; reached from the present via the Crystal Tower time rift."
+    },
+    {
+      "id": "mare_lamentorum",
+      "name": "Mare Lamentorum",
+      "dimension": "etheirys:mare_lamentorum",
+      "continent": "moon",
+      "kind": "macro_region",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 0,
+        "y": 70,
+        "z": 0
+      },
+      "radius_m": 400000,
+      "biome": "lunar_regolith",
+      "elevation_band": "surface",
+      "elevation_m": 70,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "bestways_burrow",
+      "name": "Bestways Burrow",
+      "dimension": "etheirys:mare_lamentorum",
+      "continent": "moon",
+      "kind": "settlement",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 20000,
+        "y": 66,
+        "z": 10000
+      },
+      "radius_m": 3000,
+      "biome": "loporrit_burrow",
+      "elevation_band": "surface",
+      "elevation_m": 66,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "mare_lamentorum"
+    },
+    {
+      "id": "watchers_palace",
+      "name": "The Watcher's Palace",
+      "dimension": "etheirys:mare_lamentorum",
+      "continent": "moon",
+      "kind": "landmark",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -60000,
+        "y": 90,
+        "z": -80000
+      },
+      "radius_m": 3000,
+      "biome": "lunar_palace",
+      "elevation_band": "surface",
+      "elevation_m": 90,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "mare_lamentorum"
+    },
+    {
+      "id": "lunar_subterrane",
+      "name": "The Lunar Subterrane",
+      "dimension": "etheirys:mare_lamentorum",
+      "continent": "moon",
+      "kind": "dungeon",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 40000,
+        "y": 20,
+        "z": -30000
+      },
+      "radius_m": 5000,
+      "biome": "lunar_cavern",
+      "elevation_band": "subsurface",
+      "elevation_m": 20,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "mare_lamentorum",
+      "notes": "Zodiark's resting place; tied to the Moon / Thirteenth Red Moon link."
+    },
+    {
+      "id": "ultima_thule",
+      "name": "Ultima Thule",
+      "dimension": "etheirys:ultima_thule",
+      "continent": "deep_space",
+      "kind": "macro_region",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 0,
+        "y": 80,
+        "z": 0
+      },
+      "radius_m": 300000,
+      "biome": "dead_stars_edge",
+      "elevation_band": "deep_space",
+      "elevation_m": 80,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "tural",
+      "name": "Tural",
+      "dimension": "etheirys:source",
+      "continent": "tural",
+      "kind": "macro_region",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -5400000,
+        "y": 100,
+        "z": 100000
+      },
+      "radius_m": 1600000,
+      "biome": "varied_continental",
+      "elevation_band": "surface",
+      "elevation_m": 100,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "yok_tural",
+      "name": "Yok Tural",
+      "dimension": "etheirys:source",
+      "continent": "tural",
+      "kind": "macro_region",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -4800000,
+        "y": 90,
+        "z": 350000
+      },
+      "radius_m": 800000,
+      "biome": "tropical_and_highland",
+      "elevation_band": "surface",
+      "elevation_m": 90,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "tural"
+    },
+    {
+      "id": "tuliyollal",
+      "name": "Tuliyollal",
+      "dimension": "etheirys:source",
+      "continent": "tural",
+      "kind": "city",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -4500000,
+        "y": 72,
+        "z": 400000
+      },
+      "radius_m": 5000,
+      "biome": "coastal_city",
+      "elevation_band": "surface",
+      "elevation_m": 72,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "yok_tural"
+    },
+    {
+      "id": "urqopacha",
+      "name": "Urqopacha",
+      "dimension": "etheirys:source",
+      "continent": "tural",
+      "kind": "zone",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -4900000,
+        "y": 240,
+        "z": 650000
+      },
+      "radius_m": 200000,
+      "biome": "mountain_highland",
+      "elevation_band": "surface",
+      "elevation_m": 240,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "yok_tural"
+    },
+    {
+      "id": "kozamauka",
+      "name": "Kozama'uka",
+      "dimension": "etheirys:source",
+      "continent": "tural",
+      "kind": "zone",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -4900000,
+        "y": 80,
+        "z": 150000
+      },
+      "radius_m": 200000,
+      "biome": "jungle_river",
+      "elevation_band": "surface",
+      "elevation_m": 80,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "yok_tural"
+    },
+    {
+      "id": "yak_tel",
+      "name": "Yak T'el",
+      "dimension": "etheirys:source",
+      "continent": "tural",
+      "kind": "zone",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -5300000,
+        "y": 90,
+        "z": 350000
+      },
+      "radius_m": 200000,
+      "biome": "cenote_forest",
+      "elevation_band": "surface",
+      "elevation_m": 90,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "yok_tural"
+    },
+    {
+      "id": "skydeep_cenote",
+      "name": "Skydeep Cenote",
+      "dimension": "etheirys:source",
+      "continent": "tural",
+      "kind": "landmark",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -5300000,
+        "y": 10,
+        "z": 350000
+      },
+      "radius_m": 3000,
+      "biome": "cenote",
+      "elevation_band": "subsurface",
+      "elevation_m": 10,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "yak_tel"
+    },
+    {
+      "id": "golden_city",
+      "name": "The Golden City",
+      "dimension": "etheirys:source",
+      "continent": "tural",
+      "kind": "dungeon",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -5320000,
+        "y": 0,
+        "z": 360000
+      },
+      "radius_m": 4000,
+      "biome": "golden_city",
+      "elevation_band": "subsurface",
+      "elevation_m": 0,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "yak_tel"
+    },
+    {
+      "id": "xak_tural",
+      "name": "Xak Tural",
+      "dimension": "etheirys:source",
+      "continent": "tural",
+      "kind": "macro_region",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -6100000,
+        "y": 120,
+        "z": -250000
+      },
+      "radius_m": 800000,
+      "biome": "arid_and_electrope",
+      "elevation_band": "surface",
+      "elevation_m": 120,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "tural"
+    },
+    {
+      "id": "shaaloani",
+      "name": "Shaaloani",
+      "dimension": "etheirys:source",
+      "continent": "tural",
+      "kind": "zone",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -5800000,
+        "y": 110,
+        "z": 0
+      },
+      "radius_m": 250000,
+      "biome": "arid_plains",
+      "elevation_band": "surface",
+      "elevation_m": 110,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "xak_tural"
+    },
+    {
+      "id": "heritage_found",
+      "name": "Heritage Found",
+      "dimension": "etheirys:source",
+      "continent": "tural",
+      "kind": "zone",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -6200000,
+        "y": 120,
+        "z": -300000
+      },
+      "radius_m": 250000,
+      "biome": "electrope_storm",
+      "elevation_band": "surface",
+      "elevation_m": 120,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "xak_tural"
+    },
+    {
+      "id": "solution_nine",
+      "name": "Solution Nine",
+      "dimension": "etheirys:source",
+      "continent": "tural",
+      "kind": "city",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -6250000,
+        "y": 120,
+        "z": -320000
+      },
+      "radius_m": 6000,
+      "biome": "electrope_city",
+      "elevation_band": "surface",
+      "elevation_m": 120,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "heritage_found",
+      "notes": "Alexandria's capital; Ninth Shard reflection tie-in."
+    },
+    {
+      "id": "living_memory",
+      "name": "Living Memory",
+      "dimension": "etheirys:source",
+      "continent": "tural",
+      "kind": "zone",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -6400000,
+        "y": 130,
+        "z": -500000
+      },
+      "radius_m": 150000,
+      "biome": "memory_paradise",
+      "elevation_band": "surface",
+      "elevation_m": 130,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "xak_tural"
+    },
+    {
+      "id": "alexandria_ninth",
+      "name": "Alexandria (Ninth Shard reflection)",
+      "dimension": "etheirys:shard_09",
+      "continent": "ninth",
+      "kind": "reflection_anchor",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 0,
+        "y": 100,
+        "z": 0
+      },
+      "radius_m": 200000,
+      "biome": "electrope_kingdom",
+      "elevation_band": "surface",
+      "elevation_m": 100,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "notes": "Placeholder anchor for the Ninth reflection; extensible."
+    },
+    {
+      "id": "norvrandt",
+      "name": "Norvrandt",
+      "dimension": "etheirys:first",
+      "continent": "norvrandt",
+      "kind": "macro_region",
+      "expansion": "ShB",
+      "expansions_present": [
+        "ShB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      },
+      "radius_m": 1200000,
+      "biome": "light_touched_continent",
+      "elevation_band": "surface",
+      "elevation_m": 90,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "crystarium",
+      "name": "The Crystarium",
+      "dimension": "etheirys:first",
+      "continent": "norvrandt",
+      "kind": "city",
+      "expansion": "ShB",
+      "expansions_present": [
+        "ShB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 0,
+        "y": 92,
+        "z": 0
+      },
+      "radius_m": 5000,
+      "biome": "crystal_city",
+      "elevation_band": "surface",
+      "elevation_m": 92,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "lakeland",
+      "notes": "Built around the Crystal Tower's counterpart on the First."
+    },
+    {
+      "id": "lakeland",
+      "name": "Lakeland",
+      "dimension": "etheirys:first",
+      "continent": "norvrandt",
+      "kind": "zone",
+      "expansion": "ShB",
+      "expansions_present": [
+        "ShB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 20000,
+        "y": 88,
+        "z": 20000
+      },
+      "radius_m": 200000,
+      "biome": "violet_lakeland",
+      "elevation_band": "surface",
+      "elevation_m": 88,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "norvrandt"
+    },
+    {
+      "id": "kholusia",
+      "name": "Kholusia",
+      "dimension": "etheirys:first",
+      "continent": "norvrandt",
+      "kind": "zone",
+      "expansion": "ShB",
+      "expansions_present": [
+        "ShB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -400000,
+        "y": 80,
+        "z": 100000
+      },
+      "radius_m": 220000,
+      "biome": "coastal_island",
+      "elevation_band": "surface",
+      "elevation_m": 80,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "norvrandt"
+    },
+    {
+      "id": "eulmore",
+      "name": "Eulmore",
+      "dimension": "etheirys:first",
+      "continent": "norvrandt",
+      "kind": "city",
+      "expansion": "ShB",
+      "expansions_present": [
+        "ShB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -420000,
+        "y": 110,
+        "z": 120000
+      },
+      "radius_m": 4000,
+      "biome": "coastal_city",
+      "elevation_band": "surface",
+      "elevation_m": 110,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "kholusia"
+    },
+    {
+      "id": "mt_gulg",
+      "name": "Mt. Gulg",
+      "dimension": "etheirys:first",
+      "continent": "norvrandt",
+      "kind": "dungeon",
+      "expansion": "ShB",
+      "expansions_present": [
+        "ShB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -380000,
+        "y": 400,
+        "z": 60000
+      },
+      "radius_m": 20000,
+      "biome": "light_mountain",
+      "elevation_band": "cloud_airship",
+      "elevation_m": 400,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "kholusia"
+    },
+    {
+      "id": "amh_araeng",
+      "name": "Amh Araeng",
+      "dimension": "etheirys:first",
+      "continent": "norvrandt",
+      "kind": "zone",
+      "expansion": "ShB",
+      "expansions_present": [
+        "ShB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 350000,
+        "y": 78,
+        "z": 350000
+      },
+      "radius_m": 250000,
+      "biome": "desert_light_wall",
+      "elevation_band": "surface",
+      "elevation_m": 78,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "norvrandt"
+    },
+    {
+      "id": "il_mheg",
+      "name": "Il Mheg",
+      "dimension": "etheirys:first",
+      "continent": "norvrandt",
+      "kind": "zone",
+      "expansion": "ShB",
+      "expansions_present": [
+        "ShB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -100000,
+        "y": 100,
+        "z": -350000
+      },
+      "radius_m": 220000,
+      "biome": "fae_highlands",
+      "elevation_band": "surface",
+      "elevation_m": 100,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "norvrandt"
+    },
+    {
+      "id": "raktika_greatwood",
+      "name": "The Rak'tika Greatwood",
+      "dimension": "etheirys:first",
+      "continent": "norvrandt",
+      "kind": "zone",
+      "expansion": "ShB",
+      "expansions_present": [
+        "ShB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 400000,
+        "y": 84,
+        "z": -250000
+      },
+      "radius_m": 250000,
+      "biome": "greatwood",
+      "elevation_band": "surface",
+      "elevation_m": 84,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "norvrandt"
+    },
+    {
+      "id": "the_tempest",
+      "name": "The Tempest",
+      "dimension": "etheirys:first",
+      "continent": "norvrandt",
+      "kind": "sea",
+      "expansion": "ShB",
+      "expansions_present": [
+        "ShB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 200000,
+        "y": 20,
+        "z": 700000
+      },
+      "radius_m": 300000,
+      "biome": "undersea_dome",
+      "elevation_band": "underwater",
+      "elevation_m": 20,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "norvrandt"
+    },
+    {
+      "id": "amaurot_tempest",
+      "name": "Amaurot (The Tempest, underwater)",
+      "dimension": "etheirys:first",
+      "continent": "norvrandt",
+      "kind": "lost_city",
+      "expansion": "ShB",
+      "expansions_present": [
+        "ShB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 220000,
+        "y": 8,
+        "z": 740000
+      },
+      "radius_m": 20000,
+      "biome": "sunken_ancient_city",
+      "elevation_band": "underwater",
+      "elevation_m": 8,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "the_tempest"
+    },
+    {
+      "id": "the_empty",
+      "name": "The Empty",
+      "dimension": "etheirys:first",
+      "continent": "empty",
+      "kind": "macro_region",
+      "expansion": "ShB",
+      "expansions_present": [
+        "ShB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 0,
+        "y": 70,
+        "z": -1600000
+      },
+      "radius_m": 1200000,
+      "biome": "light_blighted_wasteland",
+      "elevation_band": "surface",
+      "elevation_m": 70,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "notes": "Eden restoration site."
+    },
+    {
+      "id": "flood_of_light_expanse",
+      "name": "Flood-of-Light Expanse",
+      "dimension": "etheirys:first",
+      "continent": "empty",
+      "kind": "macro_region",
+      "expansion": "ShB",
+      "expansions_present": [
+        "ShB"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 1800000,
+        "y": 70,
+        "z": -800000
+      },
+      "radius_m": 1500000,
+      "biome": "light_flood_expanse",
+      "elevation_band": "surface",
+      "elevation_m": 70,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "void_troia_lands",
+      "name": "The Void (Troia lands)",
+      "dimension": "etheirys:thirteenth",
+      "continent": "void",
+      "kind": "macro_region",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 0,
+        "y": 72,
+        "z": 0
+      },
+      "radius_m": 900000,
+      "biome": "void_blighted",
+      "elevation_band": "surface",
+      "elevation_m": 72,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "fell_court_of_troia",
+      "name": "The Fell Court of Troia",
+      "dimension": "etheirys:thirteenth",
+      "continent": "void",
+      "kind": "dungeon",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 0,
+        "y": 72,
+        "z": 0
+      },
+      "radius_m": 4000,
+      "biome": "void_castle",
+      "elevation_band": "surface",
+      "elevation_m": 72,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "void_troia_lands"
+    },
+    {
+      "id": "zeros_domain",
+      "name": "Zero's Domain",
+      "dimension": "etheirys:thirteenth",
+      "continent": "void",
+      "kind": "zone",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 180000,
+        "y": 70,
+        "z": 120000
+      },
+      "radius_m": 100000,
+      "biome": "void_blighted",
+      "elevation_band": "surface",
+      "elevation_m": 70,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "void_troia_lands"
+    },
+    {
+      "id": "baron",
+      "name": "Baron",
+      "dimension": "etheirys:thirteenth",
+      "continent": "void",
+      "kind": "castle",
+      "expansion": "EW",
+      "expansions_present": [
+        "EW"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 200000,
+        "y": 74,
+        "z": 140000
+      },
+      "radius_m": 4000,
+      "biome": "void_castle",
+      "elevation_band": "surface",
+      "elevation_m": 74,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "zeros_domain"
+    },
+    {
+      "id": "world_of_darkness",
+      "name": "The World of Darkness",
+      "dimension": "etheirys:thirteenth",
+      "continent": "void",
+      "kind": "dungeon",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -250000,
+        "y": 60,
+        "z": -200000
+      },
+      "radius_m": 30000,
+      "biome": "void_darkness",
+      "elevation_band": "surface",
+      "elevation_m": 60,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "void_troia_lands",
+      "notes": "Void-side of the Crystal Tower."
+    },
+    {
+      "id": "red_moon",
+      "name": "The Red Moon",
+      "dimension": "etheirys:thirteenth",
+      "continent": "void_moon",
+      "kind": "moon",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 0,
+        "y": 400,
+        "z": -1500000
+      },
+      "radius_m": 300000,
+      "biome": "red_lunar",
+      "elevation_band": "moon",
+      "elevation_m": 400,
+      "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "contramemoria",
+      "name": "Contramemoria",
+      "dimension": "etheirys:thirteenth",
+      "continent": "void_moon",
+      "kind": "landmark",
+      "expansion": "DT",
+      "expansions_present": [
+        "DT"
+      ],
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 30000,
+        "y": 410,
+        "z": -1520000
+      },
+      "radius_m": 5000,
+      "biome": "red_lunar",
+      "elevation_band": "surface",
+      "elevation_m": 410,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "red_moon"
+    }
+  ]
+}
