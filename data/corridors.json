@@ -1260,6 +1260,126 @@
       "bidirectional": true,
       "dimension_scope": "same_dimension",
       "invisible_walls": false
+    },
+    {
+      "id": "western_thanalan_yafaem",
+      "name": "Western Thanalan to Yafaem Saltmoor",
+      "from": "western_thanalan",
+      "to": "yafaem_saltmoor",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "yafaem_weeping_city",
+      "name": "Yafaem Saltmoor to the Weeping City of Mhach",
+      "from": "yafaem_saltmoor",
+      "to": "weeping_city_of_mhach",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "western_la_noscea_yafaem",
+      "name": "Western La Noscea coast to Yafaem Saltmoor",
+      "from": "western_la_noscea",
+      "to": "yafaem_saltmoor",
+      "mode": "boat",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "uldah_mhach_airship",
+      "name": "Ul’dah to the Weeping City of Mhach airship",
+      "from": "uldah",
+      "to": "weeping_city_of_mhach",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "southern_thanalan_gold_saucer",
+      "name": "Southern Thanalan to the Gold Saucer",
+      "from": "southern_thanalan",
+      "to": "manderville_gold_saucer",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "uldah_gold_saucer_airship",
+      "name": "Ul’dah to the Gold Saucer airship",
+      "from": "uldah",
+      "to": "manderville_gold_saucer",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "gridania_gold_saucer_airship",
+      "name": "Gridania to the Gold Saucer airship",
+      "from": "gridania",
+      "to": "manderville_gold_saucer",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "limsa_gold_saucer_airship",
+      "name": "Limsa Lominsa to the Gold Saucer airship",
+      "from": "limsa_lominsa",
+      "to": "manderville_gold_saucer",
+      "mode": "airship",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "outer_la_noscea_nym",
+      "name": "Outer La Noscea to the Floating City of Nym",
+      "from": "outer_la_noscea",
+      "to": "floating_city_of_nym",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "upper_la_noscea_nym",
+      "name": "Upper La Noscea to the Floating City of Nym",
+      "from": "upper_la_noscea",
+      "to": "floating_city_of_nym",
+      "mode": "boat",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "east_shroud_sylphlands",
+      "name": "East Shroud to the Sylphlands",
+      "from": "east_shroud",
+      "to": "sylphlands",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
+    },
+    {
+      "id": "gridania_sylphlands",
+      "name": "Gridania to the Sylphlands",
+      "from": "gridania",
+      "to": "sylphlands",
+      "mode": "overland",
+      "bidirectional": true,
+      "dimension_scope": "same_dimension",
+      "invisible_walls": false
     }
   ]
 }

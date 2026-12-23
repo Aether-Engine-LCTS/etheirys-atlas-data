@@ -45,6 +45,16 @@ Plain Node ESM, **zero dependencies**, no \`node_modules\`. Built by Glasswing.
 - Crystal Tower / Elpis time rift <-> Elpis (\`era-00-amaurot\`)
 - Golden City / Skydeep Cenote <-> Living Memory, and Living Memory <-> Alexandria (Ninth reflection)
 - Ragnarok (Old Sharlayan) <-> Ultima Thule
+- Weeping City of Mhach (Yafaem Saltmoor) <-> The Thirteenth (`mhach_void_egress`; Shadow of Mhach / Void Ark)
+
+### Newly recalled locations
+
+- **The Weeping City of Mhach** and **Yafaem Saltmoor** (west of Thanalan): Fifth Astral Era Void mage capital, with overland, boat and airship links to Aldenard.
+- **The Manderville Gold Saucer** (above Southern Thanalan): airship links to Ul'dah, Gridania and Limsa Lominsa; tagged `gate`, `leap_of_faith`, `parkour`.
+- **The Floating City of Nym** (Outer/Upper La Noscea): Fifth Astral Era Scholar city-state; tagged as a Gold Saucer Leap of Faith venue and a War of the Magi counterpart to Mhach and Amdapor.
+- **The Sylphlands** (East Shroud): linked to East Shroud and Gridania; tagged as a Gold Saucer Leap of Faith venue.
+
+Optional `tags` arrays on regions are additive metadata.
 
 Lore grounding reflects the storylines as remembered; refine it with lore surveys.
 

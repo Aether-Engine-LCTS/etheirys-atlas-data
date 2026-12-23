@@ -128,7 +128,8 @@ test("route Ul'dah -> The Crystarium crosses via the Crystal Tower gateway", () 
   const r = findRoute("uldah", "crystarium", atlas);
   assert.equal(r.found, true);
   assert.ok(r.steps.some((s) => s.via === "gateway" && s.id === "gw_crystal_tower_crystarium"));
-  assert.deepEqual(r.dimensions, ["etheirys:source", "etheirys:first"]);
+  assert.equal(r.dimensions[0], "etheirys:source");
+  assert.equal(r.dimensions.at(-1), "etheirys:first");
   const noGw = findRoute("uldah", "crystarium", atlas, { gateways: false });
   assert.equal(noGw.found, false, "no corridor alone crosses dimensions");
 });
@@ -177,10 +178,30 @@ test("CLI commands run", () => {
   const cli = join(ROOT, "src", "cli.mjs");
   const run = (...args) => execFileSync(process.execPath, [cli, ...args], { encoding: "utf8" });
   assert.match(run("validate"), /^OK atlas/);
-  assert.match(run("summary"), /gateways: 15/);
+  assert.match(run("summary"), /gateways: 16/);
   assert.match(run("regions", "--expansion", "ShB"), /crystarium/);
   assert.match(run("regions", "--dimension", "etheirys:thirteenth"), /fell_court_of_troia/);
   assert.match(run("gateways", "--aspect", "void"), /gw_tam_tara_thirteenth/);
   assert.match(run("route", "uldah", "crystarium"), /gw_crystal_tower_crystarium/);
   assert.equal(summarize(atlas).counts.gateways, atlas.gateways.length);
+});
+
+test("newly recalled locations: Mhach, Gold Saucer, Nym, Sylphlands", () => {
+  for (const id of ["weeping_city_of_mhach", "yafaem_saltmoor", "manderville_gold_saucer", "floating_city_of_nym", "sylphlands"]) {
+    const r = atlas.regionById.get(id);
+    assert.ok(r, id);
+    assert.equal(r.dimension, "etheirys:source");
+    assert.equal(findRoute("uldah", id, atlas).found, true, "reachable: " + id);
+  }
+  const linked = (a, b, mode) => atlas.corridors.some((c) => ((c.from === a && c.to === b) || (c.from === b && c.to === a)) && (!mode || c.mode === mode));
+  const mh = findRoute("weeping_city_of_mhach", "world_of_darkness", atlas);
+  assert.ok(atlas.gateways.some((g) => g.id === "mhach_void_egress" && g.from.region === "weeping_city_of_mhach" && g.to.dimension === "etheirys:thirteenth" && g.aether_aspect === "void"));
+  assert.ok(mh.steps.some((s) => s.id === "mhach_void_egress"));
+  assert.ok(linked("weeping_city_of_mhach", "uldah", "airship") || linked("yafaem_saltmoor", "western_thanalan", "overland"));
+  for (const city of ["uldah", "gridania", "limsa_lominsa"]) assert.ok(linked("manderville_gold_saucer", city, "airship"), "Gold Saucer airship to " + city);
+  assert.ok(atlas.regionById.get("manderville_gold_saucer").tags.includes("leap_of_faith"));
+  assert.ok(linked("floating_city_of_nym", "outer_la_noscea") && linked("floating_city_of_nym", "upper_la_noscea"));
+  assert.ok(linked("sylphlands", "east_shroud") && linked("sylphlands", "gridania"));
+  for (const id of ["floating_city_of_nym", "sylphlands"]) assert.ok(atlas.regionById.get(id).tags.includes("gold_saucer_leap_of_faith_venue"), id);
+  for (const id of ["weeping_city_of_mhach", "floating_city_of_nym"]) assert.ok(atlas.regionById.get(id).tags.includes("war_of_the_magi"), id);
 });

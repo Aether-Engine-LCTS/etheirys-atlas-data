@@ -459,6 +459,39 @@
       "aether_aspect": "astral",
       "notes": "Deep-space crossing.",
       "coordinate_status": "calibrated_macro_placeholder"
+    },
+    {
+      "id": "mhach_void_egress",
+      "name": "The Weeping City of Mhach (Yafaem Saltmoor) to The Thirteenth",
+      "from": {
+        "dimension": "etheirys:source",
+        "region": "weeping_city_of_mhach",
+        "x": -200000,
+        "y": 72,
+        "z": 310000
+      },
+      "to": {
+        "dimension": "etheirys:thirteenth",
+        "region": "world_of_darkness",
+        "x": -250000,
+        "y": 60,
+        "z": -200000
+      },
+      "kind": "void_egress",
+      "stability": "unstable",
+      "bidirectional": true,
+      "eras": [
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "storyline_source": "Shadow of Mhach / Void Ark alliance raid series: Mhach Void mages summoned Voidsent; the Weeping City of Mhach is steeped in Void egress.",
+      "aether_aspect": "void",
+      "notes": "Major Thirteenth egress gateway from the Fifth Astral Era Void mage capital. Thirteenth-side landing is a placeholder pending lore survey.",
+      "coordinate_status": "calibrated_macro_placeholder"
     }
   ]
 }

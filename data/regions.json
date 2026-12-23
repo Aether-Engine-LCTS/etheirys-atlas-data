@@ -3381,6 +3381,197 @@
       "elevation_m": 410,
       "coordinate_status": "calibrated_macro_placeholder",
       "parent": "red_moon"
+    },
+    {
+      "id": "yafaem_saltmoor",
+      "name": "Yafaem Saltmoor",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "zone",
+      "expansion": "HW",
+      "expansions_present": [
+        "HW"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -190000,
+        "y": 70,
+        "z": 300000
+      },
+      "radius_m": 40000,
+      "biome": "salt_marsh",
+      "elevation_band": "surface",
+      "elevation_m": 70,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "western_thanalan",
+      "tags": [
+        "fifth_astral_era",
+        "war_of_the_magi"
+      ],
+      "notes": "Saltmoor west of Thanalan where the ruins of Mhach lie."
+    },
+    {
+      "id": "weeping_city_of_mhach",
+      "name": "The Weeping City of Mhach",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "raid",
+      "expansion": "HW",
+      "expansions_present": [
+        "HW"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -200000,
+        "y": 72,
+        "z": 310000
+      },
+      "radius_m": 6000,
+      "biome": "sunken_void_mage_city",
+      "elevation_band": "surface",
+      "elevation_m": 72,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "yafaem_saltmoor",
+      "tags": [
+        "fifth_astral_era",
+        "war_of_the_magi",
+        "void_mage_capital",
+        "shadow_of_mhach",
+        "void_ark"
+      ],
+      "notes": "Fifth Astral Era Void mage capital; War of the Magi counterpart to Amdapor and Nym. Major Thirteenth egress point."
+    },
+    {
+      "id": "manderville_gold_saucer",
+      "name": "The Manderville Gold Saucer",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "landmark",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 90000,
+        "y": 420,
+        "z": 520000
+      },
+      "radius_m": 5000,
+      "biome": "manderville_pleasure_dome",
+      "elevation_band": "cloud_airship",
+      "elevation_m": 420,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "southern_thanalan",
+      "tags": [
+        "gold_saucer",
+        "gate",
+        "leap_of_faith",
+        "parkour"
+      ],
+      "notes": "Manderville pleasure resort above Southern Thanalan; home of GATE and the Leap of Faith parkour challenges."
+    },
+    {
+      "id": "floating_city_of_nym",
+      "name": "The Floating City of Nym",
+      "dimension": "etheirys:source",
+      "continent": "vylbrand",
+      "kind": "landmark",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": -750000,
+        "y": 150,
+        "z": 180000
+      },
+      "radius_m": 6000,
+      "biome": "nym_ruins",
+      "elevation_band": "surface",
+      "elevation_m": 150,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "outer_la_noscea",
+      "tags": [
+        "fifth_astral_era",
+        "war_of_the_magi",
+        "scholar_city_state",
+        "leap_of_faith",
+        "parkour",
+        "gold_saucer_leap_of_faith_venue"
+      ],
+      "notes": "Fifth Astral Era Scholar city-state between Outer and Upper La Noscea; War of the Magi counterpart to Mhach and Amdapor; Gold Saucer Leap of Faith parkour venue."
+    },
+    {
+      "id": "sylphlands",
+      "name": "The Sylphlands",
+      "dimension": "etheirys:source",
+      "continent": "aldenard",
+      "kind": "settlement",
+      "expansion": "ARR",
+      "expansions_present": [
+        "ARR"
+      ],
+      "eras": [
+        "era-01-pre-calamity",
+        "era-02-post-calamity",
+        "era-03-heavensward",
+        "era-04-stormblood",
+        "era-05-shadowbringers",
+        "era-06-endwalker",
+        "era-07-dawntrail"
+      ],
+      "center": {
+        "x": 330000,
+        "y": 86,
+        "z": -50000
+      },
+      "radius_m": 8000,
+      "biome": "sylph_forest",
+      "elevation_band": "surface",
+      "elevation_m": 86,
+      "coordinate_status": "calibrated_macro_placeholder",
+      "parent": "east_shroud",
+      "tags": [
+        "sylph_territory",
+        "leap_of_faith",
+        "parkour",
+        "gold_saucer_leap_of_faith_venue"
+      ],
+      "notes": "Sylph territory in the East Shroud; Gold Saucer Leap of Faith parkour venue."
     }
   ]
 }
