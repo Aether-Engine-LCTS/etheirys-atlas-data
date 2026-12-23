@@ -14,6 +14,16 @@ Plain Node ESM, **zero dependencies**, no \`node_modules\`. Built by Glasswing.
 - Regions tagged \`world_source_landmark\` reuse the exact \`x\`/\`z\` of the matching landmark in [etheirys-world-source](https://github.com/Aether-Engine-LCTS/etheirys-world-source) \`layer0/world.json\` (Ul'dah, Copperbell Mines, Ishgard, Limsa Lominsa, Gridania, Toto-Rak, Tam-Tara Deepcroft, Amaurot anchor, Garlemald). \`validate\` checks this parity whenever the sibling repo sits next to this one.
 - **All numeric coordinates and elevations are calibrated macro-scale placeholders** (\`"coordinate_status": "calibrated_macro_placeholder"\`), laid out to honour true relative geography and ready to be refined against lore measurements.
 
+## Eorzean scale units (`src/units.mjs`)
+
+The Survival edition uses the Eorzean convention **ilm for ilm, yalm for yalm, malm for malm**:
+
+- **1 yalm = 1 Minecraft block** (1 yalm is about 0.9144 m, one yard).
+- **1 malm = 1,760 yalms = 1,760 blocks.**
+- **1 ilm = 1/36 yalm.**
+
+Helpers: `toYalms`, `toMalms`, `toIlms`, `fromMalms`, `fromYalms`, `splitEorzeanDistance`, `formatEorzeanDistance`, `horizontalDistance`, `compassDirection` (re-exported from `src/atlas.mjs`). The stored grid itself stays 1 block = 1 m as shared with etheirys-world-source; the yalm convention is the gameplay/navigation layer on the same block grid.
+
 ## Eras
 
 | Era | Status |
@@ -30,6 +40,7 @@ Plain Node ESM, **zero dependencies**, no \`node_modules\`. Built by Glasswing.
 | \`data/dimensions.json\` | Era registry and dimensions: \`etheirys:source\` (full continuous planet surface, sky islands and seas, no invisible walls), \`etheirys:first\` (Norvrandt, The Empty, Flood-of-Light expanse), \`etheirys:thirteenth\` (the Void), \`etheirys:mare_lamentorum\` (the Moon, linked to the Source space band at \`y >= 10000\`), \`etheirys:ultima_thule\`, and reflection slots \`etheirys:shard_02\` … \`etheirys:shard_12\` (the Ninth carries the Alexandria tie-in). Each dimension maps to its world-source id (\`source\`, \`shard_01\` … \`shard_13\`, \`moons\`) and its Minecraft dimension name. |
 | \`data/regions.json\` | Regions with dimension, continent, kind, expansion, Eras, center \`{x, y, z}\`, radius, biome and elevation band. Tural lies west across the Indigo Deep; Aldenard/Eorzea is center-west; Old Sharlayan is northwest; Ilsabard is north-center; Thavnair lies south of Ilsabard; Othard is east; Hingashi is far east. |
 | \`data/corridors.json\` | Overland passes, sea lanes, airship routes, boat and cave links between regions. Every corridor declares \`invisible_walls: false\`. |
+| \`data/settlements.json\` | Populated Source settlements (cities, towns, camps, outposts, taverns, hamlets) with vanilla villager population data for the Survival edition: \`id\`, \`name\`, \`region_id\`, \`dimension\`, \`x\`/\`y\`/\`z\`, \`kind\`, \`villager_type\`, \`villager_count\`, \`professions\`, \`workstations\`, \`beds\`, \`notes\`. Extensible: append entries whose \`region_id\` exists in \`regions.json\`. |
 | \`data/gateways.json\` | Dimensional gateways: \`id\`, \`name\`, \`from\`/\`to\` (\`dimension\`, \`region\`, \`x\`, \`y\`, \`z\`), \`kind\`, \`stability\`, \`eras\`, \`storyline_source\`, \`aether_aspect\`, \`notes\`. |
 
 ### Gateways (starter registry)
@@ -69,6 +80,8 @@ getRegionsByExpansion("ShB", atlas);
 getRegionsByDimension("etheirys:thirteenth", atlas);
 findGateways({ aspect: "void" }, atlas);
 findRoute("uldah", "crystarium", atlas);       // BFS across corridors + gateways
+getSettlements({}, atlas);                     // populated settlements + villager data
+formatEorzeanDistance(9000);                   // "5 malms 200 yalms"
 \`\`\`
 
 ## CLI
@@ -80,6 +93,7 @@ node src/cli.mjs summary
 node src/cli.mjs regions [--expansion ARR|HW|SB|ShB|EW|DT] [--dimension <dim>]
 node src/cli.mjs gateways [--dimension <dim>] [--aspect void|light|astral|temporal|lightning]
 node src/cli.mjs route <from-region> <to-region> [--era <era-id>] [--no-gateways]
+node src/cli.mjs settlements [--kind camp] [--region <id>] [--from uldah]   # coordinates + yalm/malm distances
 \`\`\`
 
 Add \`--json\` to any command for machine-readable output.

@@ -1,0 +1,1107 @@
+{
+  "$schema_note": "Populated Source settlements for the Etheirys Survival edition. Coordinates are atlas block coordinates (x east, z south); y is a hint, the builder snaps to the generated surface. villager_* fields map to vanilla Minecraft villager types, professions and job-site blocks. Extensible: append entries with a region_id from regions.json.",
+  "coordinate_units": "blocks (1 block = 1 yalm in the Survival convention; 1 malm = 1,760 yalms)",
+  "settlements": [
+    {
+      "id": "uldah",
+      "name": "Ul'dah",
+      "region_id": "uldah",
+      "dimension": "etheirys:source",
+      "x": 60000,
+      "y": 78,
+      "z": 380000,
+      "kind": "city",
+      "villager_type": "desert",
+      "villager_count": 14,
+      "professions": [
+        "armorer",
+        "weaponsmith",
+        "toolsmith",
+        "mason",
+        "librarian",
+        "cleric",
+        "cartographer"
+      ],
+      "workstations": [
+        "blast_furnace",
+        "grindstone",
+        "smithing_table",
+        "stonecutter",
+        "lectern",
+        "brewing_stand",
+        "cartography_table"
+      ],
+      "beds": 14,
+      "notes": "Jewel of the Desert; the Sultana's city. Survival spawn crossroads of Thanalan lie just outside its western gate."
+    },
+    {
+      "id": "lost_hope",
+      "name": "Lost Hope",
+      "region_id": "western_thanalan",
+      "dimension": "etheirys:source",
+      "x": -40000,
+      "y": 84,
+      "z": 350000,
+      "kind": "camp",
+      "villager_type": "desert",
+      "villager_count": 5,
+      "professions": [
+        "farmer",
+        "mason",
+        "toolsmith",
+        "fletcher"
+      ],
+      "workstations": [
+        "composter",
+        "stonecutter",
+        "smithing_table",
+        "fletching_table"
+      ],
+      "beds": 5,
+      "notes": "Forgotten refugee camp in Western Thanalan, pressed against the cliffs."
+    },
+    {
+      "id": "stonesthrow",
+      "name": "Stonesthrow",
+      "region_id": "western_thanalan",
+      "dimension": "etheirys:source",
+      "x": -26000,
+      "y": 84,
+      "z": 336000,
+      "kind": "camp",
+      "villager_type": "desert",
+      "villager_count": 6,
+      "professions": [
+        "farmer",
+        "butcher",
+        "leatherworker",
+        "mason"
+      ],
+      "workstations": [
+        "composter",
+        "smoker",
+        "cauldron",
+        "stonecutter"
+      ],
+      "beds": 6,
+      "notes": "Mining settlement in Western Thanalan just west of Ul'dah; Copperbell Mines lie to the north."
+    },
+    {
+      "id": "horizon",
+      "name": "Horizon",
+      "region_id": "western_thanalan",
+      "dimension": "etheirys:source",
+      "x": -34000,
+      "y": 84,
+      "z": 354000,
+      "kind": "town",
+      "villager_type": "desert",
+      "villager_count": 7,
+      "professions": [
+        "cartographer",
+        "librarian",
+        "farmer",
+        "cleric"
+      ],
+      "workstations": [
+        "cartography_table",
+        "lectern",
+        "composter",
+        "brewing_stand"
+      ],
+      "beds": 7,
+      "notes": "Western Thanalan trade town and aetheryte plaza on the road to Vesper Bay."
+    },
+    {
+      "id": "black_brush_station",
+      "name": "Black Brush Station",
+      "region_id": "central_thanalan",
+      "dimension": "etheirys:source",
+      "x": 80000,
+      "y": 80,
+      "z": 360000,
+      "kind": "outpost",
+      "villager_type": "desert",
+      "villager_count": 5,
+      "professions": [
+        "mason",
+        "toolsmith",
+        "armorer"
+      ],
+      "workstations": [
+        "stonecutter",
+        "smithing_table",
+        "blast_furnace"
+      ],
+      "beds": 5,
+      "notes": "Central Thanalan mining station and chocobo stop."
+    },
+    {
+      "id": "camp_drybone",
+      "name": "Camp Drybone",
+      "region_id": "eastern_thanalan",
+      "dimension": "etheirys:source",
+      "x": 180000,
+      "y": 80,
+      "z": 400000,
+      "kind": "camp",
+      "villager_type": "desert",
+      "villager_count": 6,
+      "professions": [
+        "cleric",
+        "farmer",
+        "leatherworker",
+        "mason"
+      ],
+      "workstations": [
+        "brewing_stand",
+        "composter",
+        "cauldron",
+        "stonecutter"
+      ],
+      "beds": 6,
+      "notes": "Eastern Thanalan settlement beside the Church of Saint Adama Landama."
+    },
+    {
+      "id": "little_ala_mhigo",
+      "name": "Little Ala Mhigo",
+      "region_id": "southern_thanalan",
+      "dimension": "etheirys:source",
+      "x": 50000,
+      "y": 76,
+      "z": 485000,
+      "kind": "town",
+      "villager_type": "savanna",
+      "villager_count": 7,
+      "professions": [
+        "weaponsmith",
+        "armorer",
+        "fletcher",
+        "farmer"
+      ],
+      "workstations": [
+        "grindstone",
+        "blast_furnace",
+        "fletching_table",
+        "composter"
+      ],
+      "beds": 7,
+      "notes": "Refugee town of Ala Mhigan expatriates in Southern Thanalan."
+    },
+    {
+      "id": "forgotten_springs",
+      "name": "Forgotten Springs",
+      "region_id": "sagolii_desert",
+      "dimension": "etheirys:source",
+      "x": -2000,
+      "y": 72,
+      "z": 574000,
+      "kind": "hamlet",
+      "villager_type": "desert",
+      "villager_count": 5,
+      "professions": [
+        "cleric",
+        "farmer",
+        "shepherd"
+      ],
+      "workstations": [
+        "brewing_stand",
+        "composter",
+        "loom"
+      ],
+      "beds": 5,
+      "notes": "U tribe oasis settlement deep in the Sagolii Desert."
+    },
+    {
+      "id": "ceruleum_processing_plant",
+      "name": "Ceruleum Processing Plant",
+      "region_id": "northern_thanalan",
+      "dimension": "etheirys:source",
+      "x": 120000,
+      "y": 86,
+      "z": 256000,
+      "kind": "outpost",
+      "villager_type": "desert",
+      "villager_count": 4,
+      "professions": [
+        "toolsmith",
+        "armorer",
+        "mason"
+      ],
+      "workstations": [
+        "smithing_table",
+        "blast_furnace",
+        "stonecutter"
+      ],
+      "beds": 4,
+      "notes": "Garlean ceruleum refinery in Northern Thanalan."
+    },
+    {
+      "id": "manderville_gold_saucer",
+      "name": "Manderville Gold Saucer",
+      "region_id": "manderville_gold_saucer",
+      "dimension": "etheirys:source",
+      "x": 90000,
+      "y": 300,
+      "z": 520000,
+      "kind": "town",
+      "villager_type": "desert",
+      "villager_count": 6,
+      "professions": [
+        "cartographer",
+        "librarian",
+        "leatherworker",
+        "farmer"
+      ],
+      "workstations": [
+        "cartography_table",
+        "lectern",
+        "cauldron",
+        "composter"
+      ],
+      "beds": 6,
+      "sky_platform": true,
+      "notes": "Manderville pleasure dome above Southern Thanalan (atlas landmark y=420); Java build height caps at y=319, so in Survival it is a sky platform at y=300 reached by a ladder tower from the water below."
+    },
+    {
+      "id": "gridania",
+      "name": "Gridania",
+      "region_id": "gridania",
+      "dimension": "etheirys:source",
+      "x": 180000,
+      "y": 82,
+      "z": -40000,
+      "kind": "city",
+      "villager_type": "taiga",
+      "villager_count": 12,
+      "professions": [
+        "fletcher",
+        "librarian",
+        "cleric",
+        "farmer",
+        "leatherworker",
+        "shepherd",
+        "cartographer"
+      ],
+      "workstations": [
+        "fletching_table",
+        "lectern",
+        "brewing_stand",
+        "composter",
+        "cauldron",
+        "loom",
+        "cartography_table"
+      ],
+      "beds": 12,
+      "notes": "The forest city-state of the Black Shroud."
+    },
+    {
+      "id": "buscarrons_druthers",
+      "name": "Buscarron's Druthers",
+      "region_id": "south_shroud",
+      "dimension": "etheirys:source",
+      "x": 184000,
+      "y": 84,
+      "z": 82000,
+      "kind": "tavern",
+      "villager_type": "taiga",
+      "villager_count": 5,
+      "professions": [
+        "farmer",
+        "butcher",
+        "leatherworker",
+        "fletcher"
+      ],
+      "workstations": [
+        "composter",
+        "smoker",
+        "cauldron",
+        "fletching_table"
+      ],
+      "beds": 5,
+      "notes": "South Shroud tavern run by Buscarron."
+    },
+    {
+      "id": "quarrymill",
+      "name": "Quarrymill",
+      "region_id": "south_shroud",
+      "dimension": "etheirys:source",
+      "x": 206000,
+      "y": 84,
+      "z": 78000,
+      "kind": "town",
+      "villager_type": "taiga",
+      "villager_count": 6,
+      "professions": [
+        "mason",
+        "toolsmith",
+        "farmer",
+        "fletcher"
+      ],
+      "workstations": [
+        "stonecutter",
+        "smithing_table",
+        "composter",
+        "fletching_table"
+      ],
+      "beds": 6,
+      "notes": "South Shroud settlement beside the ruins of Gelmorra."
+    },
+    {
+      "id": "hawthorne_hut",
+      "name": "Hawthorne Hut",
+      "region_id": "east_shroud",
+      "dimension": "etheirys:source",
+      "x": 288000,
+      "y": 84,
+      "z": -12000,
+      "kind": "hamlet",
+      "villager_type": "taiga",
+      "villager_count": 4,
+      "professions": [
+        "farmer",
+        "shepherd",
+        "fletcher"
+      ],
+      "workstations": [
+        "composter",
+        "loom",
+        "fletching_table"
+      ],
+      "beds": 4,
+      "notes": "East Shroud hamlet of the Hawthorne family."
+    },
+    {
+      "id": "bentbranch_meadows",
+      "name": "Bentbranch Meadows",
+      "region_id": "central_shroud",
+      "dimension": "etheirys:source",
+      "x": 180000,
+      "y": 82,
+      "z": -18000,
+      "kind": "camp",
+      "villager_type": "plains",
+      "villager_count": 5,
+      "professions": [
+        "shepherd",
+        "leatherworker",
+        "farmer"
+      ],
+      "workstations": [
+        "loom",
+        "cauldron",
+        "composter"
+      ],
+      "beds": 5,
+      "notes": "Central Shroud chocobo ranch of the Lancers' Guild."
+    },
+    {
+      "id": "camp_tranquil",
+      "name": "Camp Tranquil",
+      "region_id": "east_shroud",
+      "dimension": "etheirys:source",
+      "x": 310000,
+      "y": 84,
+      "z": -8000,
+      "kind": "camp",
+      "villager_type": "swamp",
+      "villager_count": 4,
+      "professions": [
+        "fisherman",
+        "farmer",
+        "cleric"
+      ],
+      "workstations": [
+        "barrel",
+        "composter",
+        "brewing_stand"
+      ],
+      "beds": 4,
+      "notes": "East Shroud camp on the edge of the marshes."
+    },
+    {
+      "id": "hyrstmill",
+      "name": "Hyrstmill",
+      "region_id": "north_shroud",
+      "dimension": "etheirys:source",
+      "x": 200000,
+      "y": 86,
+      "z": -144000,
+      "kind": "hamlet",
+      "villager_type": "taiga",
+      "villager_count": 4,
+      "professions": [
+        "farmer",
+        "toolsmith",
+        "fletcher"
+      ],
+      "workstations": [
+        "composter",
+        "smithing_table",
+        "fletching_table"
+      ],
+      "beds": 4,
+      "notes": "North Shroud hamlet."
+    },
+    {
+      "id": "fallgourd_float",
+      "name": "Fallgourd Float",
+      "region_id": "north_shroud",
+      "dimension": "etheirys:source",
+      "x": 218000,
+      "y": 86,
+      "z": -160000,
+      "kind": "town",
+      "villager_type": "taiga",
+      "villager_count": 6,
+      "professions": [
+        "fisherman",
+        "farmer",
+        "librarian",
+        "cartographer"
+      ],
+      "workstations": [
+        "barrel",
+        "composter",
+        "lectern",
+        "cartography_table"
+      ],
+      "beds": 6,
+      "notes": "North Shroud settlement on the river."
+    },
+    {
+      "id": "limsa_lominsa",
+      "name": "Limsa Lominsa",
+      "region_id": "limsa_lominsa",
+      "dimension": "etheirys:source",
+      "x": -640000,
+      "y": 84,
+      "z": 120000,
+      "kind": "city",
+      "villager_type": "plains",
+      "villager_count": 12,
+      "professions": [
+        "fisherman",
+        "cartographer",
+        "weaponsmith",
+        "armorer",
+        "librarian",
+        "cleric",
+        "butcher"
+      ],
+      "workstations": [
+        "barrel",
+        "cartography_table",
+        "grindstone",
+        "blast_furnace",
+        "lectern",
+        "brewing_stand",
+        "smoker"
+      ],
+      "beds": 12,
+      "notes": "The maritime city-state of Vylbrand."
+    },
+    {
+      "id": "camp_overlook",
+      "name": "Camp Overlook",
+      "region_id": "middle_la_noscea",
+      "dimension": "etheirys:source",
+      "x": -592000,
+      "y": 86,
+      "z": 86000,
+      "kind": "camp",
+      "villager_type": "plains",
+      "villager_count": 5,
+      "professions": [
+        "farmer",
+        "mason",
+        "fisherman",
+        "shepherd"
+      ],
+      "workstations": [
+        "composter",
+        "stonecutter",
+        "barrel",
+        "loom"
+      ],
+      "beds": 5,
+      "notes": "Middle La Noscea camp on the cliffs."
+    },
+    {
+      "id": "bronze_lake",
+      "name": "Bronze Lake",
+      "region_id": "upper_la_noscea",
+      "dimension": "etheirys:source",
+      "x": -650000,
+      "y": 110,
+      "z": 14000,
+      "kind": "camp",
+      "villager_type": "plains",
+      "villager_count": 5,
+      "professions": [
+        "fisherman",
+        "farmer",
+        "cleric",
+        "leatherworker"
+      ],
+      "workstations": [
+        "barrel",
+        "composter",
+        "brewing_stand",
+        "cauldron"
+      ],
+      "beds": 5,
+      "notes": "Upper La Noscea hot-spring camp."
+    },
+    {
+      "id": "aleport",
+      "name": "Aleport",
+      "region_id": "western_la_noscea",
+      "dimension": "etheirys:source",
+      "x": -710000,
+      "y": 84,
+      "z": 116000,
+      "kind": "town",
+      "villager_type": "plains",
+      "villager_count": 6,
+      "professions": [
+        "fisherman",
+        "farmer",
+        "butcher",
+        "cartographer"
+      ],
+      "workstations": [
+        "barrel",
+        "composter",
+        "smoker",
+        "cartography_table"
+      ],
+      "beds": 6,
+      "notes": "Western La Noscea port town."
+    },
+    {
+      "id": "swiftperch",
+      "name": "Swiftperch",
+      "region_id": "western_la_noscea",
+      "dimension": "etheirys:source",
+      "x": -728000,
+      "y": 84,
+      "z": 100000,
+      "kind": "outpost",
+      "villager_type": "plains",
+      "villager_count": 4,
+      "professions": [
+        "fisherman",
+        "fletcher",
+        "mason"
+      ],
+      "workstations": [
+        "barrel",
+        "fletching_table",
+        "stonecutter"
+      ],
+      "beds": 4,
+      "notes": "Western La Noscea outpost and lighthouse."
+    },
+    {
+      "id": "summerford_farms",
+      "name": "Summerford Farms",
+      "region_id": "middle_la_noscea",
+      "dimension": "etheirys:source",
+      "x": -612000,
+      "y": 86,
+      "z": 88000,
+      "kind": "hamlet",
+      "villager_type": "plains",
+      "villager_count": 5,
+      "professions": [
+        "farmer",
+        "shepherd",
+        "butcher"
+      ],
+      "workstations": [
+        "composter",
+        "loom",
+        "smoker"
+      ],
+      "beds": 5,
+      "notes": "Middle La Noscea farming hamlet."
+    },
+    {
+      "id": "costa_del_sol",
+      "name": "Costa del Sol",
+      "region_id": "eastern_la_noscea",
+      "dimension": "etheirys:source",
+      "x": -544000,
+      "y": 78,
+      "z": 176000,
+      "kind": "town",
+      "villager_type": "jungle",
+      "villager_count": 6,
+      "professions": [
+        "fisherman",
+        "farmer",
+        "librarian",
+        "leatherworker"
+      ],
+      "workstations": [
+        "barrel",
+        "composter",
+        "lectern",
+        "cauldron"
+      ],
+      "beds": 6,
+      "notes": "Eastern La Noscea resort town."
+    },
+    {
+      "id": "wineport",
+      "name": "Wineport",
+      "region_id": "eastern_la_noscea",
+      "dimension": "etheirys:source",
+      "x": -528000,
+      "y": 78,
+      "z": 164000,
+      "kind": "hamlet",
+      "villager_type": "plains",
+      "villager_count": 4,
+      "professions": [
+        "farmer",
+        "butcher",
+        "librarian"
+      ],
+      "workstations": [
+        "composter",
+        "smoker",
+        "lectern"
+      ],
+      "beds": 4,
+      "notes": "Eastern La Noscea winery hamlet."
+    },
+    {
+      "id": "moraby_drydocks",
+      "name": "Moraby Drydocks",
+      "region_id": "lower_la_noscea",
+      "dimension": "etheirys:source",
+      "x": -610000,
+      "y": 80,
+      "z": 158000,
+      "kind": "town",
+      "villager_type": "plains",
+      "villager_count": 6,
+      "professions": [
+        "fisherman",
+        "toolsmith",
+        "mason",
+        "cartographer"
+      ],
+      "workstations": [
+        "barrel",
+        "smithing_table",
+        "stonecutter",
+        "cartography_table"
+      ],
+      "beds": 6,
+      "notes": "Lower La Noscea shipyard town."
+    },
+    {
+      "id": "camp_dragonhead",
+      "name": "Camp Dragonhead",
+      "region_id": "coerthas_central_highlands",
+      "dimension": "etheirys:source",
+      "x": 70000,
+      "y": 180,
+      "z": -472000,
+      "kind": "outpost",
+      "villager_type": "snow",
+      "villager_count": 6,
+      "professions": [
+        "armorer",
+        "weaponsmith",
+        "fletcher",
+        "cleric"
+      ],
+      "workstations": [
+        "blast_furnace",
+        "grindstone",
+        "fletching_table",
+        "brewing_stand"
+      ],
+      "beds": 6,
+      "notes": "House Fortemps outpost in the Coerthas Central Highlands."
+    },
+    {
+      "id": "ishgard",
+      "name": "Ishgard",
+      "region_id": "ishgard",
+      "dimension": "etheirys:source",
+      "x": 40000,
+      "y": 190,
+      "z": -520000,
+      "kind": "city",
+      "villager_type": "snow",
+      "villager_count": 12,
+      "professions": [
+        "armorer",
+        "weaponsmith",
+        "cleric",
+        "librarian",
+        "mason",
+        "leatherworker"
+      ],
+      "workstations": [
+        "blast_furnace",
+        "grindstone",
+        "brewing_stand",
+        "lectern",
+        "stonecutter",
+        "cauldron"
+      ],
+      "beds": 12,
+      "notes": "The Holy See of Ishgard."
+    },
+    {
+      "id": "falcons_nest",
+      "name": "Falcon's Nest",
+      "region_id": "coerthas_western_highlands",
+      "dimension": "etheirys:source",
+      "x": -180000,
+      "y": 200,
+      "z": -612000,
+      "kind": "outpost",
+      "villager_type": "snow",
+      "villager_count": 5,
+      "professions": [
+        "armorer",
+        "fletcher",
+        "butcher"
+      ],
+      "workstations": [
+        "blast_furnace",
+        "fletching_table",
+        "smoker"
+      ],
+      "beds": 5,
+      "notes": "Coerthas Western Highlands garrison."
+    },
+    {
+      "id": "tailfeather",
+      "name": "Tailfeather",
+      "region_id": "dravanian_forelands",
+      "dimension": "etheirys:source",
+      "x": 394000,
+      "y": 150,
+      "z": -594000,
+      "kind": "hamlet",
+      "villager_type": "taiga",
+      "villager_count": 5,
+      "professions": [
+        "fletcher",
+        "leatherworker",
+        "farmer"
+      ],
+      "workstations": [
+        "fletching_table",
+        "cauldron",
+        "composter"
+      ],
+      "beds": 5,
+      "notes": "Hunter's hamlet in the Dravanian Forelands."
+    },
+    {
+      "id": "anyx_trine",
+      "name": "Anyx Trine",
+      "region_id": "dravanian_forelands",
+      "dimension": "etheirys:source",
+      "x": 412000,
+      "y": 150,
+      "z": -608000,
+      "kind": "town",
+      "villager_type": "taiga",
+      "villager_count": 4,
+      "professions": [
+        "cleric",
+        "librarian",
+        "mason"
+      ],
+      "workstations": [
+        "brewing_stand",
+        "lectern",
+        "stonecutter"
+      ],
+      "beds": 4,
+      "notes": "Dragon town in the Dravanian Forelands."
+    },
+    {
+      "id": "idyllshire",
+      "name": "Idyllshire",
+      "region_id": "idyllshire",
+      "dimension": "etheirys:source",
+      "x": 600000,
+      "y": 180,
+      "z": -520000,
+      "kind": "town",
+      "villager_type": "taiga",
+      "villager_count": 7,
+      "professions": [
+        "librarian",
+        "cartographer",
+        "toolsmith",
+        "farmer",
+        "cleric"
+      ],
+      "workstations": [
+        "lectern",
+        "cartography_table",
+        "smithing_table",
+        "composter",
+        "brewing_stand"
+      ],
+      "beds": 7,
+      "notes": "Goblin-and-adventurer town in the Dravanian Hinterlands."
+    },
+    {
+      "id": "revenants_toll",
+      "name": "Revenant's Toll",
+      "region_id": "revenants_toll",
+      "dimension": "etheirys:source",
+      "x": 300000,
+      "y": 90,
+      "z": -290000,
+      "kind": "town",
+      "villager_type": "plains",
+      "villager_count": 7,
+      "professions": [
+        "armorer",
+        "librarian",
+        "cartographer",
+        "cleric",
+        "farmer"
+      ],
+      "workstations": [
+        "blast_furnace",
+        "lectern",
+        "cartography_table",
+        "brewing_stand",
+        "composter"
+      ],
+      "beds": 7,
+      "notes": "Mor Dhona adventurer town by the Crystal Tower."
+    },
+    {
+      "id": "rhalgrs_reach",
+      "name": "Rhalgr's Reach",
+      "region_id": "rhalgrs_reach",
+      "dimension": "etheirys:source",
+      "x": 700000,
+      "y": 170,
+      "z": -60000,
+      "kind": "town",
+      "villager_type": "savanna",
+      "villager_count": 7,
+      "professions": [
+        "weaponsmith",
+        "cleric",
+        "farmer",
+        "fletcher"
+      ],
+      "workstations": [
+        "grindstone",
+        "brewing_stand",
+        "composter",
+        "fletching_table"
+      ],
+      "beds": 7,
+      "notes": "Resistance sanctuary in the Fringes of Gyr Abania."
+    },
+    {
+      "id": "ala_mhigo",
+      "name": "Ala Mhigo",
+      "region_id": "ala_mhigo",
+      "dimension": "etheirys:source",
+      "x": 1000000,
+      "y": 150,
+      "z": -100000,
+      "kind": "city",
+      "villager_type": "savanna",
+      "villager_count": 10,
+      "professions": [
+        "armorer",
+        "weaponsmith",
+        "mason",
+        "librarian",
+        "farmer"
+      ],
+      "workstations": [
+        "blast_furnace",
+        "grindstone",
+        "stonecutter",
+        "lectern",
+        "composter"
+      ],
+      "beds": 10,
+      "notes": "The mountain city-state of Gyr Abania."
+    },
+    {
+      "id": "kugane",
+      "name": "Kugane",
+      "region_id": "kugane",
+      "dimension": "etheirys:source",
+      "x": 6300000,
+      "y": 70,
+      "z": -250000,
+      "kind": "city",
+      "villager_type": "plains",
+      "villager_count": 10,
+      "professions": [
+        "fisherman",
+        "cartographer",
+        "librarian",
+        "leatherworker",
+        "farmer"
+      ],
+      "workstations": [
+        "barrel",
+        "cartography_table",
+        "lectern",
+        "cauldron",
+        "composter"
+      ],
+      "beds": 10,
+      "notes": "Hingashi port city in the Far East."
+    },
+    {
+      "id": "namai",
+      "name": "Namai",
+      "region_id": "yanxia",
+      "dimension": "etheirys:source",
+      "x": 4192000,
+      "y": 90,
+      "z": -490000,
+      "kind": "hamlet",
+      "villager_type": "plains",
+      "villager_count": 5,
+      "professions": [
+        "farmer",
+        "fisherman",
+        "fletcher"
+      ],
+      "workstations": [
+        "composter",
+        "barrel",
+        "fletching_table"
+      ],
+      "beds": 5,
+      "notes": "Yanxian village."
+    },
+    {
+      "id": "reunion",
+      "name": "Reunion",
+      "region_id": "azim_steppe",
+      "dimension": "etheirys:source",
+      "x": 4500000,
+      "y": 160,
+      "z": -990000,
+      "kind": "town",
+      "villager_type": "savanna",
+      "villager_count": 6,
+      "professions": [
+        "shepherd",
+        "leatherworker",
+        "butcher",
+        "cartographer"
+      ],
+      "workstations": [
+        "loom",
+        "cauldron",
+        "smoker",
+        "cartography_table"
+      ],
+      "beds": 6,
+      "notes": "Doman enclave on the Azim Steppe."
+    },
+    {
+      "id": "old_sharlayan",
+      "name": "Old Sharlayan",
+      "region_id": "old_sharlayan",
+      "dimension": "etheirys:source",
+      "x": -1799880,
+      "y": 90,
+      "z": -2600000,
+      "kind": "city",
+      "villager_type": "snow",
+      "villager_count": 10,
+      "professions": [
+        "librarian",
+        "cartographer",
+        "cleric",
+        "farmer",
+        "toolsmith"
+      ],
+      "workstations": [
+        "lectern",
+        "cartography_table",
+        "brewing_stand",
+        "composter",
+        "smithing_table"
+      ],
+      "beds": 10,
+      "notes": "Scholar city on the northern isle of Sharlayan."
+    },
+    {
+      "id": "radz_at_han",
+      "name": "Radz-at-Han",
+      "region_id": "radz_at_han",
+      "dimension": "etheirys:source",
+      "x": 1400000,
+      "y": 78,
+      "z": -700000,
+      "kind": "city",
+      "villager_type": "jungle",
+      "villager_count": 10,
+      "professions": [
+        "librarian",
+        "cleric",
+        "leatherworker",
+        "farmer",
+        "cartographer"
+      ],
+      "workstations": [
+        "lectern",
+        "brewing_stand",
+        "cauldron",
+        "composter",
+        "cartography_table"
+      ],
+      "beds": 10,
+      "notes": "Thavnairian city of alchemy."
+    },
+    {
+      "id": "tuliyollal",
+      "name": "Tuliyollal",
+      "region_id": "tuliyollal",
+      "dimension": "etheirys:source",
+      "x": -4500000,
+      "y": 72,
+      "z": 400000,
+      "kind": "city",
+      "villager_type": "jungle",
+      "villager_count": 10,
+      "professions": [
+        "fisherman",
+        "farmer",
+        "librarian",
+        "mason",
+        "cartographer"
+      ],
+      "workstations": [
+        "barrel",
+        "composter",
+        "lectern",
+        "stonecutter",
+        "cartography_table"
+      ],
+      "beds": 10,
+      "notes": "Capital of Tural."
+    }
+  ]
+}

@@ -3,6 +3,8 @@ import { readFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
+export * from "./units.mjs";
+
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const MINECRAFT_BORDER = 29999984;
 export const REQUIRED_EXPANSIONS = ["ARR", "HW", "SB", "ShB", "EW", "DT"];
@@ -16,6 +18,8 @@ export function loadAtlas(dataDir = join(ROOT, "data")) {
   const regs = readJson(join(dataDir, "regions.json"));
   const cors = readJson(join(dataDir, "corridors.json"));
   const gws = readJson(join(dataDir, "gateways.json"));
+  const setPath = join(dataDir, "settlements.json");
+  const sets = existsSync(setPath) ? readJson(setPath) : { settlements: [] };
   const atlas = {
     scale: dims.scale,
     minecraft_world_border: dims.minecraft_world_border,
@@ -23,11 +27,13 @@ export function loadAtlas(dataDir = join(ROOT, "data")) {
     dimensions: dims.dimensions,
     regions: regs.regions,
     corridors: cors.corridors,
-    gateways: gws.gateways
+    gateways: gws.gateways,
+    settlements: sets.settlements ?? []
   };
   atlas.dimensionById = new Map(atlas.dimensions.map((d) => [d.id, d]));
   atlas.regionById = new Map(atlas.regions.map((r) => [r.id, r]));
   atlas.eraIds = new Set(atlas.eras.map((e) => e.id));
+  atlas.settlementById = new Map(atlas.settlements.map((x) => [x.id, x]));
   return atlas;
 }
 
@@ -41,6 +47,7 @@ export function validateAtlas(atlas = loadAtlas(), opts = {}) {
     for (const x of arr) { if (seen.has(x.id)) errors.push("duplicate " + label + " id: " + x.id); seen.add(x.id); }
   };
   dup(atlas.dimensions, "dimension"); dup(atlas.regions, "region"); dup(atlas.corridors, "corridor"); dup(atlas.gateways, "gateway");
+  dup(atlas.settlements ?? [], "settlement");
 
   if (atlas.scale?.blocks_per_meter !== 1) errors.push("scale must be 1 block = 1 meter");
   for (const e of CORE_ERAS) if (!atlas.eraIds.has(e)) errors.push("missing core era " + e);
@@ -90,6 +97,8 @@ export function validateAtlas(atlas = loadAtlas(), opts = {}) {
     for (const e of g.eras ?? []) if (!atlas.eraIds.has(e)) errors.push(g.id + ": unknown era " + e);
   }
 
+  errors.push(...validateSettlements(atlas));
+
   // Anchor parity with etheirys-world-source, when the sibling repo is present.
   const wsRoot = opts.worldSourceRoot ?? join(ROOT, "..", "etheirys-world-source");
   const anchors = checkWorldSourceAnchors(atlas, wsRoot);
@@ -99,7 +108,7 @@ export function validateAtlas(atlas = loadAtlas(), opts = {}) {
   return {
     ok: errors.length === 0,
     errors, warnings,
-    counts: { dimensions: atlas.dimensions.length, regions: atlas.regions.length, corridors: atlas.corridors.length, gateways: atlas.gateways.length, eras: atlas.eras.length },
+    counts: { dimensions: atlas.dimensions.length, regions: atlas.regions.length, corridors: atlas.corridors.length, gateways: atlas.gateways.length, eras: atlas.eras.length, settlements: (atlas.settlements ?? []).length, villagers: (atlas.settlements ?? []).reduce((n, x) => n + (x.villager_count || 0), 0) },
     world_source_anchors: anchors
   };
 }
@@ -208,10 +217,77 @@ export function findRoute(fromRef, toRef, atlas = loadAtlas(), opts = {}) {
 export function summarize(atlas = loadAtlas()) {
   const count = (arr, key) => arr.reduce((m, x) => { const k = typeof key === "function" ? key(x) : x[key]; m[k] = (m[k] ?? 0) + 1; return m; }, {});
   return {
-    counts: { dimensions: atlas.dimensions.length, regions: atlas.regions.length, corridors: atlas.corridors.length, gateways: atlas.gateways.length, eras: atlas.eras.length },
+    counts: { dimensions: atlas.dimensions.length, regions: atlas.regions.length, corridors: atlas.corridors.length, gateways: atlas.gateways.length, eras: atlas.eras.length, settlements: (atlas.settlements ?? []).length, villagers: (atlas.settlements ?? []).reduce((n, x) => n + (x.villager_count || 0), 0) },
+    settlements_by_kind: count(atlas.settlements ?? [], "kind"),
     regions_by_dimension: count(atlas.regions, "dimension"),
     regions_by_expansion: count(atlas.regions, "expansion"),
     corridors_by_mode: count(atlas.corridors, "mode"),
     gateways_by_aspect: count(atlas.gateways, "aether_aspect")
   };
+}
+
+// ---- Settlements & villager population registry (Survival edition) ----
+
+export const SETTLEMENT_KINDS = ["city", "town", "camp", "outpost", "tavern", "hamlet"];
+export const VILLAGER_TYPES = ["desert", "plains", "savanna", "snow", "swamp", "taiga", "jungle"];
+export const VILLAGER_PROFESSIONS = ["farmer", "armorer", "weaponsmith", "toolsmith", "cleric", "librarian", "butcher", "fisherman", "shepherd", "mason", "cartographer", "leatherworker", "fletcher"];
+export const JOB_SITE_BLOCKS = ["composter", "blast_furnace", "grindstone", "smithing_table", "brewing_stand", "lectern", "smoker", "barrel", "loom", "stonecutter", "cartography_table", "cauldron", "fletching_table"];
+export const PROFESSION_WORKSTATION = Object.freeze({
+  farmer: "composter", armorer: "blast_furnace", weaponsmith: "grindstone", toolsmith: "smithing_table",
+  cleric: "brewing_stand", librarian: "lectern", butcher: "smoker", fisherman: "barrel", shepherd: "loom",
+  mason: "stonecutter", cartographer: "cartography_table", leatherworker: "cauldron", fletcher: "fletching_table"
+});
+const SETTLEMENT_FIELDS = ["id", "name", "region_id", "dimension", "x", "y", "z", "kind", "villager_type", "villager_count", "professions", "workstations", "beds", "notes"];
+
+/** Validate the settlements registry. Returns an array of error strings. */
+export function validateSettlements(atlas) {
+  const errors = [];
+  const list = atlas.settlements ?? [];
+  for (const s of list) {
+    const tag = "settlement " + (s.id ?? "<no id>");
+    for (const f of SETTLEMENT_FIELDS) if (s[f] === undefined || s[f] === null) errors.push(tag + ": missing field " + f);
+    if (typeof s.id === "string" && !/^[a-z0-9_]+$/.test(s.id)) errors.push(tag + ": id must be snake_case");
+    const r = atlas.regionById.get(s.region_id);
+    if (!r) errors.push(tag + ": unknown region_id " + s.region_id);
+    else if (r.dimension !== s.dimension) errors.push(tag + ": region " + s.region_id + " is in " + r.dimension + ", not " + s.dimension);
+    if (!atlas.dimensionById.has(s.dimension)) errors.push(tag + ": unknown dimension " + s.dimension);
+    if (!inside(s.x) || !inside(s.z)) errors.push(tag + ": coordinates outside Minecraft world border");
+    if (!Number.isFinite(s.y) || s.y < -64 || s.y > 319) errors.push(tag + ": y outside build height -64..319");
+    if (!SETTLEMENT_KINDS.includes(s.kind)) errors.push(tag + ": invalid kind " + s.kind);
+    if (!VILLAGER_TYPES.includes(s.villager_type)) errors.push(tag + ": invalid villager_type " + s.villager_type);
+    if (!Number.isInteger(s.villager_count) || s.villager_count < 1) errors.push(tag + ": villager_count must be a positive integer");
+    if (!Number.isInteger(s.beds) || s.beds < s.villager_count) errors.push(tag + ": beds must be an integer >= villager_count");
+    if (!Array.isArray(s.professions) || s.professions.length === 0) errors.push(tag + ": professions must be a non-empty array");
+    else for (const p of s.professions) if (!VILLAGER_PROFESSIONS.includes(p)) errors.push(tag + ": invalid profession " + p);
+    if (!Array.isArray(s.workstations) || s.workstations.length === 0) errors.push(tag + ": workstations must be a non-empty array");
+    else {
+      for (const w of s.workstations) if (!JOB_SITE_BLOCKS.includes(w)) errors.push(tag + ": invalid workstation " + w);
+      for (const p of s.professions ?? []) {
+        const w = PROFESSION_WORKSTATION[p];
+        if (w && !s.workstations.includes(w)) errors.push(tag + ": profession " + p + " needs workstation " + w);
+      }
+    }
+  }
+  // Settlements must not overlap each other's build footprints (same dimension, < 64 blocks apart).
+  for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
+    const a = list[i], b = list[j];
+    if (a.dimension === b.dimension && Math.hypot(a.x - b.x, a.z - b.z) < 64) errors.push("settlements " + a.id + " and " + b.id + " overlap (< 64 blocks apart)");
+  }
+  return errors;
+}
+
+/** All settlements, optionally filtered by { region, kind, dimension }. */
+export function getSettlements(filter = {}, atlas = loadAtlas()) {
+  let list = atlas.settlements ?? [];
+  if (filter.region) list = list.filter((s) => s.region_id === filter.region);
+  if (filter.kind) list = list.filter((s) => s.kind === filter.kind);
+  if (filter.dimension) { const d = resolveDimension(filter.dimension, atlas); list = list.filter((s) => s.dimension === d); }
+  return list;
+}
+
+/** Look up a settlement by id or name (case/space/underscore-insensitive). */
+export function resolveSettlement(ref, atlas = loadAtlas()) {
+  const n = (v) => String(v ?? "").toLowerCase().replace(/[\s_'-]+/g, "");
+  const k = n(ref);
+  return (atlas.settlements ?? []).find((s) => n(s.id) === k || n(s.name) === k) ?? null;
 }

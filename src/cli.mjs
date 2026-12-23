@@ -1,6 +1,7 @@
 #!/usr/bin/env node
-// etheirys-atlas CLI: validate | summary | regions | gateways | route
-import { loadAtlas, validateAtlas, getRegionsByExpansion, getRegionsByDimension, findGateways, findRoute, summarize, resolveDimension } from "./atlas.mjs";
+// etheirys-atlas CLI: validate | summary | regions | gateways | route | settlements
+import { loadAtlas, validateAtlas, getRegionsByExpansion, getRegionsByDimension, findGateways, findRoute, summarize, resolveDimension, getSettlements, formatEorzeanDistance } from "./atlas.mjs";
+import { horizontalDistance, compassDirection } from "./units.mjs";
 
 const argv = process.argv.slice(2);
 const cmd = argv[0];
@@ -12,7 +13,7 @@ for (let i = 1; i < argv.length; i++) {
   else pos.push(a);
 }
 const json = !!flags.json;
-const usage = "Usage:\n  etheirys-atlas validate [--json]\n  etheirys-atlas summary [--json]\n  etheirys-atlas regions [--expansion ARR|HW|SB|ShB|EW|DT] [--dimension <dim>] [--json]\n  etheirys-atlas gateways [--dimension <dim>] [--aspect void|light|astral|temporal|...] [--region <id>] [--json]\n  etheirys-atlas route <from-region> <to-region> [--era <era-id>] [--no-gateways] [--json]";
+const usage = "Usage:\n  etheirys-atlas validate [--json]\n  etheirys-atlas summary [--json]\n  etheirys-atlas regions [--expansion ARR|HW|SB|ShB|EW|DT] [--dimension <dim>] [--json]\n  etheirys-atlas gateways [--dimension <dim>] [--aspect void|light|astral|temporal|...] [--region <id>] [--json]\n  etheirys-atlas route <from-region> <to-region> [--era <era-id>] [--no-gateways] [--json]\n  etheirys-atlas settlements [--kind city|town|camp|outpost|tavern|hamlet] [--region <id>] [--from <settlement-id>] [--json]";
 
 try {
   const atlas = loadAtlas();
@@ -30,6 +31,18 @@ try {
     const s = summarize(atlas);
     if (json) console.log(JSON.stringify(s, null, 2));
     else for (const [k, v] of Object.entries(s)) { console.log(k + ":"); for (const [a, b] of Object.entries(v)) console.log("  " + a + ": " + b); }
+  } else if (cmd === "settlements") {
+    const list = getSettlements({ kind: flags.kind, region: flags.region }, atlas);
+    const origin = atlas.settlementById.get(flags.from || "uldah") ?? atlas.settlementById.get("uldah");
+    if (json) console.log(JSON.stringify(list, null, 2));
+    else {
+      for (const s of list) {
+        const d = origin ? horizontalDistance(origin, s) : 0;
+        const dir = origin ? compassDirection(origin, s) : "";
+        console.log([s.id.padEnd(28), s.kind.padEnd(8), s.region_id.padEnd(28), ("(" + s.x + ", " + s.y + ", " + s.z + ")").padEnd(30), String(s.villager_count).padStart(3) + " villagers", (origin && s.id !== origin.id ? formatEorzeanDistance(d) + " " + dir + " of " + origin.name : "").padEnd(40), s.name].join(" "));
+      }
+      console.log(list.length + " settlements, " + list.reduce((n, s) => n + s.villager_count, 0) + " villagers");
+    }
   } else if (cmd === "regions") {
     let list = atlas.regions;
     if (flags.expansion) { const ids = new Set(getRegionsByExpansion(flags.expansion, atlas).map((r) => r.id)); list = list.filter((r) => ids.has(r.id)); }
